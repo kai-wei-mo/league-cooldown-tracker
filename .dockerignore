@@ -1,0 +1,14 @@
+.git
+.gitignore
+**/.DS_Store
+**/*.log
+**/.env
+**/.env.*
+
+web/node_modules
+web/dist
+**/.vite
+**/*.tsbuildinfo
+
+agent-tools
+.cursor
