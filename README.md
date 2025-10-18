@@ -2,6 +2,8 @@
 
 Tracking summoner spells for all five lanes in a Summoner's Rift game.
 
+![App demo](demo.png)
+
 ## Web app
 
 ```bash
