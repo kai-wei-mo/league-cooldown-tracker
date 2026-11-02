@@ -35,6 +35,6 @@ export const MAX_ABILITY_HASTE = 500;
 export const DEFAULT_SKILL_MAX_ORDER = ["Q", "W", "E"] as const;
 
 export const GITHUB_REPO_URL =
-  "https://github.com/kai-wei-mo/league-summoner-tracker";
+  "https://github.com/kai-wei-mo/league-cooldown-tracker";
 
 export const APP_VERSION = __APP_VERSION__;

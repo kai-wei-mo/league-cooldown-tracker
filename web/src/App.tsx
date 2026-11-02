@@ -100,7 +100,7 @@ function App() {
       <header className="app-header">
         <div className="app-header-top">
           <div className="app-title-block">
-            <h1>Summoner Tracker</h1>
+            <h1>Cooldown Tracker</h1>
             <div className="app-meta">
               <span>Patch {leaguePatch}</span>
               <span className="app-meta-sep" aria-hidden="true">

@@ -1,8 +1,8 @@
-# league-summoner-tracker
+# league-cooldown-tracker
 
 Track summoner spells and champion ability cooldowns for all five lanes in a Summoner's Rift game.
 
-![App demo](demo.png)
+![App demo](docs/demo.png)
 
 ## Usage
 

@@ -6,7 +6,7 @@ web/node_modules: web/package.json web/package-lock.json
 	npm ci --prefix web
 	@touch web/node_modules
 
-IMAGE ?= harbor.home.chaewon.io/kaiweimo/league-summoner-tracker:dev
+IMAGE ?= harbor.home.chaewon.io/kaiweimo/league-cooldown-tracker:dev
 PORT ?= 8080
 APP_VERSION ?= $(shell node -p "require('./web/package.json').version")
 
