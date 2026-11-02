@@ -1,12 +1,14 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import championNameToId from "../../assets/champion_name_to_id.json";
 import { GameClock } from "./components/GameClock";
+import { GitHubIcon } from "./components/GitHubIcon";
 import { LaneRow, createInitialRow } from "./components/LaneRow";
-import { LANES } from "./constants";
+import { APP_VERSION, GITHUB_REPO_URL, LANES, MIN_CHAMPION_LEVEL } from "./constants";
 import { useCooldownTicker } from "./hooks/useCooldownTicker";
 import { useGameClock } from "./hooks/useGameClock";
 import type { RowState } from "./types";
 import { buildChampionList } from "./utils/champions";
+import { getLeaguePatchLabel } from "./utils/leaguePatch";
 import { SUMMONER_SPELL_COOLDOWNS } from "./utils/summonerSpells";
 
 function App() {
@@ -22,13 +24,18 @@ function App() {
   const hasActiveCooldown = useMemo(
     () =>
       Object.values(rows).some(
-        (r) => r.cooldown1 !== null || r.cooldown2 !== null,
+        (r) =>
+          r.cooldown1 !== null ||
+          r.cooldown2 !== null ||
+          r.cooldown3 !== null ||
+          r.ultCooldown !== null,
       ),
     [rows],
   );
 
   const { gameTimeSec, setGameTimeSec } = useGameClock();
   const now = useCooldownTicker(hasActiveCooldown);
+  const leaguePatch = useMemo(() => getLeaguePatchLabel(), []);
 
   const resetNewGame = useCallback(() => {
     setGameTimeSec(0);
@@ -38,9 +45,18 @@ function App() {
         next[lane.id] = {
           ...prev[lane.id],
           ionianBoots: false,
+          crimsonLucidity: false,
           cosmicInsight: false,
           cooldown1: null,
           cooldown2: null,
+          cooldown3: null,
+          topQuestComplete: false,
+          championLevel: MIN_CHAMPION_LEVEL,
+          abilityHaste: 0,
+          shojin: false,
+          malignance: false,
+          fiendhunterBolts: false,
+          ultCooldown: null,
         };
       }
       return next;
@@ -56,11 +72,15 @@ function App() {
         const row = prev[lane.id];
         const updated = { ...row };
         let rowChanged = false;
-        for (const slot of ["cooldown1", "cooldown2"] as const) {
+        for (const slot of [
+          "cooldown1",
+          "cooldown2",
+          "cooldown3",
+          "ultCooldown",
+        ] as const) {
           const cd = row[slot];
           if (!cd) continue;
-          const remaining =
-            cd.durationSec - (now - cd.startedAt) / 1000;
+          const remaining = cd.durationSec - (now - cd.startedAt) / 1000;
           if (remaining <= 0) {
             updated[slot] = null;
             rowChanged = true;
@@ -79,7 +99,28 @@ function App() {
     <div className="app">
       <header className="app-header">
         <div className="app-header-top">
-          <h1>Summoner Tracker</h1>
+          <div className="app-title-block">
+            <h1>Summoner Tracker</h1>
+            <div className="app-meta">
+              <span>Patch {leaguePatch}</span>
+              <span className="app-meta-sep" aria-hidden="true">
+                ·
+              </span>
+              <span className="app-meta-version">
+                <span>{APP_VERSION}</span>
+                <a
+                  className="app-meta-github"
+                  href={GITHUB_REPO_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Open GitHub repository"
+                  title="GitHub"
+                >
+                  <GitHubIcon />
+                </a>
+              </span>
+            </div>
+          </div>
           <div className="game-clock-bar">
             <GameClock gameTimeSec={gameTimeSec} onSetGameTime={setGameTimeSec} />
             <button
@@ -91,10 +132,6 @@ function App() {
             </button>
           </div>
         </div>
-        <p className="app-subtitle">
-          Click a summoner to start its cooldown. Click again to clear. Use the
-          corner icon to swap spells. Click game time to sync with the match.
-        </p>
       </header>
 
       <main className="tracker">

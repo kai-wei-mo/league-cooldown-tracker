@@ -4,6 +4,9 @@ FROM node:22-alpine AS build
 
 WORKDIR /app
 
+ARG APP_VERSION=
+ENV APP_VERSION=$APP_VERSION
+
 COPY web/package.json web/package-lock.json ./web/
 RUN npm ci --prefix web
 

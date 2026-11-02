@@ -1,7 +1,5 @@
 #!/bin/bash
 
-# Fetch summoner spell cooldowns from Community Dragon and write name -> CD JSON.
-
 set -e
 
 API_URL="https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/summoner-spells.json"
@@ -16,8 +14,6 @@ fi
 
 echo "Building summoner spell cooldown map..."
 
-# Prefer CLASSIC (Summoner's Rift) entries when a spell name appears more than once
-# (e.g. Flash also has ARAM/CHERRY variants with different cooldowns).
 jq '
   [.[]
     | select(.name != null and .name != "")

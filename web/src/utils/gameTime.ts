@@ -1,4 +1,3 @@
-/** Format seconds as in-game clock (e.g. 15:30, 65:04). */
 export function formatGameTime(totalSec: number): string {
   const s = Math.max(0, Math.floor(totalSec));
   const minutes = Math.floor(s / 60);
@@ -6,7 +5,6 @@ export function formatGameTime(totalSec: number): string {
   return `${minutes}:${seconds.toString().padStart(2, "0")}`;
 }
 
-/** Parse m:ss or mm:ss; returns null if invalid. */
 export function parseGameTime(input: string): number | null {
   const trimmed = input.trim();
   if (!trimmed) return null;

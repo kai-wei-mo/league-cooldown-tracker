@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 
 export interface GameClockState {
-  /** Current in-game time in seconds (advances in real time). */
   gameTimeSec: number;
   setGameTimeSec: (sec: number) => void;
 }

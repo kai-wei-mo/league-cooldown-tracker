@@ -1,0 +1,10396 @@
+{
+  "1": {
+    "id": "Annie",
+    "name": "Annie",
+    "spells": [
+      {
+        "cooldown": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "id": "AnnieQ",
+        "image": "AnnieQ.png",
+        "maxrank": 5,
+        "name": "Disintegrate",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "id": "AnnieW",
+        "image": "AnnieW.png",
+        "maxrank": 5,
+        "name": "Incinerate",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "id": "AnnieE",
+        "image": "AnnieE.png",
+        "maxrank": 5,
+        "name": "Molten Shield",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          130,
+          115,
+          100
+        ],
+        "id": "AnnieR",
+        "image": "AnnieR.png",
+        "maxrank": 3,
+        "name": "Summon: Tibbers",
+        "slot": "R"
+      }
+    ]
+  },
+  "10": {
+    "id": "Kayle",
+    "name": "Kayle",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9.5,
+          9,
+          8.5,
+          8
+        ],
+        "id": "KayleQ",
+        "image": "KayleQ.png",
+        "maxrank": 5,
+        "name": "Radiant Blast",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "id": "KayleW",
+        "image": "KayleW.png",
+        "maxrank": 5,
+        "name": "Celestial Blessing",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          8,
+          7.5,
+          7,
+          6.5,
+          6
+        ],
+        "id": "KayleE",
+        "image": "KayleE.png",
+        "maxrank": 5,
+        "name": "Starfire Spellblade",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          140,
+          110,
+          80
+        ],
+        "id": "KayleR",
+        "image": "KayleR.png",
+        "maxrank": 3,
+        "name": "Divine Judgment",
+        "slot": "R"
+      }
+    ]
+  },
+  "101": {
+    "id": "Xerath",
+    "name": "Xerath",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          8,
+          7,
+          6,
+          5
+        ],
+        "id": "XerathArcanopulseChargeUp",
+        "image": "XerathArcanopulseChargeUp.png",
+        "maxrank": 5,
+        "name": "Arcanopulse",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "XerathArcaneBarrage2",
+        "image": "XerathArcaneBarrage2.png",
+        "maxrank": 5,
+        "name": "Eye of Destruction",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          13,
+          12.5,
+          12,
+          11.5,
+          11
+        ],
+        "id": "XerathMageSpear",
+        "image": "XerathMageSpear.png",
+        "maxrank": 5,
+        "name": "Shocking Orb",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          130,
+          115,
+          100
+        ],
+        "id": "XerathLocusOfPower2",
+        "image": "XerathLocusOfPower2.png",
+        "maxrank": 3,
+        "name": "Rite of the Arcane",
+        "slot": "R"
+      }
+    ]
+  },
+  "102": {
+    "id": "Shyvana",
+    "name": "Shyvana",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "id": "ShyvanaQ",
+        "image": "ShyvanaQ.png",
+        "maxrank": 5,
+        "name": "Emberstrike",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          13,
+          12.25,
+          11.5,
+          10.75,
+          10
+        ],
+        "id": "ShyvanaW",
+        "image": "ShyvanaW.png",
+        "maxrank": 5,
+        "name": "Inferno Aegis",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          11,
+          10,
+          9,
+          8
+        ],
+        "id": "ShyvanaE",
+        "image": "ShyvanaE.png",
+        "maxrank": 5,
+        "name": "Molten Burst",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          0,
+          0,
+          0
+        ],
+        "id": "ShyvanaR",
+        "image": "ShyvanaR.png",
+        "maxrank": 3,
+        "name": "Dragon's Descent",
+        "slot": "R"
+      }
+    ]
+  },
+  "103": {
+    "id": "Ahri",
+    "name": "Ahri",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "id": "AhriQ",
+        "image": "AhriQ.png",
+        "maxrank": 5,
+        "name": "Orb of Deception",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          9,
+          8,
+          7,
+          6,
+          5
+        ],
+        "id": "AhriW",
+        "image": "AhriW.png",
+        "maxrank": 5,
+        "name": "Fox-Fire",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "id": "AhriE",
+        "image": "AhriE.png",
+        "maxrank": 5,
+        "name": "Charm",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          140,
+          120,
+          100
+        ],
+        "id": "AhriR",
+        "image": "AhriR.png",
+        "maxrank": 3,
+        "name": "Spirit Rush",
+        "slot": "R"
+      }
+    ]
+  },
+  "104": {
+    "id": "Graves",
+    "name": "Graves",
+    "spells": [
+      {
+        "cooldown": [
+          13,
+          11.25,
+          9.5,
+          7.75,
+          6
+        ],
+        "id": "GravesQLineSpell",
+        "image": "GravesQLineSpell.png",
+        "maxrank": 5,
+        "name": "End of the Line",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          26,
+          24,
+          22,
+          20,
+          18
+        ],
+        "id": "GravesSmokeGrenade",
+        "image": "GravesSmokeGrenade.png",
+        "maxrank": 5,
+        "name": "Smoke Screen",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          15,
+          14,
+          13,
+          12
+        ],
+        "id": "GravesMove",
+        "image": "GravesMove.png",
+        "maxrank": 5,
+        "name": "Quickdraw",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          80,
+          60
+        ],
+        "id": "GravesChargeShot",
+        "image": "GravesChargeShot.png",
+        "maxrank": 3,
+        "name": "Collateral Damage",
+        "slot": "R"
+      }
+    ]
+  },
+  "105": {
+    "id": "Fizz",
+    "name": "Fizz",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          7.5,
+          7,
+          6.5,
+          6
+        ],
+        "id": "FizzQ",
+        "image": "FizzQ.png",
+        "maxrank": 5,
+        "name": "Urchin Strike",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          7,
+          6,
+          5,
+          4,
+          3
+        ],
+        "id": "FizzW",
+        "image": "FizzW.png",
+        "maxrank": 5,
+        "name": "Seastone Trident",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          14,
+          12,
+          10,
+          8
+        ],
+        "id": "FizzE",
+        "image": "FizzE.png",
+        "maxrank": 5,
+        "name": "Playful / Trickster",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "FizzR",
+        "image": "FizzR.png",
+        "maxrank": 3,
+        "name": "Chum the Waters",
+        "slot": "R"
+      }
+    ]
+  },
+  "106": {
+    "id": "Volibear",
+    "name": "Volibear",
+    "spells": [
+      {
+        "cooldown": [
+          12,
+          11.5,
+          11,
+          10.5,
+          10
+        ],
+        "id": "VolibearQ",
+        "image": "VolibearQ.png",
+        "maxrank": 5,
+        "name": "Thundering Smash",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "id": "VolibearW",
+        "image": "VolibearW.png",
+        "maxrank": 5,
+        "name": "Frenzied Maul",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "id": "VolibearE",
+        "image": "VolibearE.png",
+        "maxrank": 5,
+        "name": "Sky Splitter",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          160,
+          135,
+          110
+        ],
+        "id": "VolibearR",
+        "image": "VolibearR.png",
+        "maxrank": 3,
+        "name": "Stormbringer",
+        "slot": "R"
+      }
+    ]
+  },
+  "107": {
+    "id": "Rengar",
+    "name": "Rengar",
+    "spells": [
+      {
+        "cooldown": [
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "id": "RengarQ",
+        "image": "RengarQ.png",
+        "maxrank": 5,
+        "name": "Savagery",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "id": "RengarW",
+        "image": "RengarW.png",
+        "maxrank": 5,
+        "name": "Battle Roar",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "id": "RengarE",
+        "image": "RengarE.png",
+        "maxrank": 5,
+        "name": "Bola Strike",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          90,
+          80
+        ],
+        "id": "RengarR",
+        "image": "RengarR.png",
+        "maxrank": 3,
+        "name": "Thrill of the Hunt",
+        "slot": "R"
+      }
+    ]
+  },
+  "11": {
+    "id": "MasterYi",
+    "name": "Master Yi",
+    "spells": [
+      {
+        "cooldown": [
+          20,
+          19.5,
+          19,
+          18.5,
+          18
+        ],
+        "id": "AlphaStrike",
+        "image": "AlphaStrike.png",
+        "maxrank": 5,
+        "name": "Alpha Strike",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "id": "Meditate",
+        "image": "Meditate.png",
+        "maxrank": 5,
+        "name": "Meditate",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "id": "WujuStyle",
+        "image": "WujuStyle.png",
+        "maxrank": 5,
+        "name": "Wuju Style",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          85,
+          85,
+          85
+        ],
+        "id": "Highlander",
+        "image": "Highlander.png",
+        "maxrank": 3,
+        "name": "Highlander",
+        "slot": "R"
+      }
+    ]
+  },
+  "110": {
+    "id": "Varus",
+    "name": "Varus",
+    "spells": [
+      {
+        "cooldown": [
+          16,
+          15,
+          14,
+          13,
+          12
+        ],
+        "id": "VarusQ",
+        "image": "VarusQ.png",
+        "maxrank": 5,
+        "name": "Piercing Arrow",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          40,
+          40,
+          40,
+          40,
+          40
+        ],
+        "id": "VarusW",
+        "image": "VarusW.png",
+        "maxrank": 5,
+        "name": "Blighted Quiver",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          18,
+          16,
+          14,
+          12,
+          10
+        ],
+        "id": "VarusE",
+        "image": "VarusE.png",
+        "maxrank": 5,
+        "name": "Hail of Arrows",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          80,
+          60
+        ],
+        "id": "VarusR",
+        "image": "VarusR.png",
+        "maxrank": 3,
+        "name": "Chain of Corruption",
+        "slot": "R"
+      }
+    ]
+  },
+  "111": {
+    "id": "Nautilus",
+    "name": "Nautilus",
+    "spells": [
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "NautilusAnchorDrag",
+        "image": "NautilusAnchorDrag.png",
+        "maxrank": 5,
+        "name": "Dredge Line",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "id": "NautilusPiercingGaze",
+        "image": "NautilusPiercingGaze.png",
+        "maxrank": 5,
+        "name": "Titan's Wrath",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          7,
+          6.5,
+          6,
+          5.5,
+          5
+        ],
+        "id": "NautilusSplashZone",
+        "image": "NautilusSplashZone.png",
+        "maxrank": 5,
+        "name": "Riptide",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "NautilusGrandLine",
+        "image": "NautilusGrandLine.png",
+        "maxrank": 3,
+        "name": "Depth Charge",
+        "slot": "R"
+      }
+    ]
+  },
+  "112": {
+    "id": "Viktor",
+    "name": "Viktor",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          8,
+          7,
+          6,
+          5
+        ],
+        "id": "ViktorQ",
+        "image": "ViktorQ.png",
+        "maxrank": 5,
+        "name": "Siphon Power",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          17,
+          16,
+          15,
+          14,
+          13
+        ],
+        "id": "ViktorW",
+        "image": "ViktorW.png",
+        "maxrank": 5,
+        "name": "Gravity Field",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          11,
+          10,
+          9,
+          8
+        ],
+        "id": "ViktorE",
+        "image": "ViktorE.png",
+        "maxrank": 5,
+        "name": "Hextech Ray",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "ViktorR",
+        "image": "ViktorR.png",
+        "maxrank": 3,
+        "name": "Arcane Storm",
+        "slot": "R"
+      }
+    ]
+  },
+  "113": {
+    "id": "Sejuani",
+    "name": "Sejuani",
+    "spells": [
+      {
+        "cooldown": [
+          18,
+          16.5,
+          15,
+          13.5,
+          12
+        ],
+        "id": "SejuaniQ",
+        "image": "SejuaniQ.png",
+        "maxrank": 5,
+        "name": "Arctic Assault",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          9,
+          8,
+          7,
+          6,
+          5
+        ],
+        "id": "SejuaniW",
+        "image": "SejuaniW.png",
+        "maxrank": 5,
+        "name": "Winter's Wrath",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          1.5,
+          1.5,
+          1.5,
+          1.5,
+          1.5
+        ],
+        "id": "SejuaniE",
+        "image": "SejuaniE.png",
+        "maxrank": 5,
+        "name": "Permafrost",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          105,
+          90
+        ],
+        "id": "SejuaniR",
+        "image": "SejuaniR.png",
+        "maxrank": 3,
+        "name": "Glacial Prison",
+        "slot": "R"
+      }
+    ]
+  },
+  "114": {
+    "id": "Fiora",
+    "name": "Fiora",
+    "spells": [
+      {
+        "cooldown": [
+          13,
+          11.25,
+          9.5,
+          7.75,
+          6
+        ],
+        "id": "FioraQ",
+        "image": "FioraQ.png",
+        "maxrank": 5,
+        "name": "Lunge",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          24,
+          22,
+          20,
+          18,
+          16
+        ],
+        "id": "FioraW",
+        "image": "FioraW.png",
+        "maxrank": 5,
+        "name": "Riposte",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          11,
+          10,
+          9,
+          8,
+          7
+        ],
+        "id": "FioraE",
+        "image": "FioraE.png",
+        "maxrank": 5,
+        "name": "Bladework",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          110,
+          90,
+          70
+        ],
+        "id": "FioraR",
+        "image": "FioraR.png",
+        "maxrank": 3,
+        "name": "Grand Challenge",
+        "slot": "R"
+      }
+    ]
+  },
+  "115": {
+    "id": "Ziggs",
+    "name": "Ziggs",
+    "spells": [
+      {
+        "cooldown": [
+          6,
+          5.5,
+          5,
+          4.5,
+          4
+        ],
+        "id": "ZiggsQ",
+        "image": "ZiggsQ.png",
+        "maxrank": 5,
+        "name": "Bouncing Bomb",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          20,
+          18,
+          16,
+          14,
+          12
+        ],
+        "id": "ZiggsW",
+        "image": "ZiggsW.png",
+        "maxrank": 5,
+        "name": "Satchel Charge",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "id": "ZiggsE",
+        "image": "ZiggsE.png",
+        "maxrank": 5,
+        "name": "Hexplosive Minefield",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          95,
+          70
+        ],
+        "id": "ZiggsR",
+        "image": "ZiggsR.png",
+        "maxrank": 3,
+        "name": "Mega Inferno Bomb",
+        "slot": "R"
+      }
+    ]
+  },
+  "117": {
+    "id": "Lulu",
+    "name": "Lulu",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "id": "LuluQ",
+        "image": "LuluQ.png",
+        "maxrank": 5,
+        "name": "Glitterlance",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "id": "LuluW",
+        "image": "LuluW.png",
+        "maxrank": 5,
+        "name": "Whimsy",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          10,
+          9.5,
+          9,
+          8.5,
+          8
+        ],
+        "id": "LuluE",
+        "image": "LuluE.png",
+        "maxrank": 5,
+        "name": "Help, Pix!",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "LuluR",
+        "image": "LuluR.png",
+        "maxrank": 3,
+        "name": "Wild Growth",
+        "slot": "R"
+      }
+    ]
+  },
+  "119": {
+    "id": "Draven",
+    "name": "Draven",
+    "spells": [
+      {
+        "cooldown": [
+          12,
+          11,
+          10,
+          9,
+          8
+        ],
+        "id": "DravenSpinning",
+        "image": "DravenSpinning.png",
+        "maxrank": 5,
+        "name": "Spinning Axe",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "id": "DravenFury",
+        "image": "DravenFury.png",
+        "maxrank": 5,
+        "name": "Blood Rush",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          15,
+          14,
+          13,
+          12
+        ],
+        "id": "DravenDoubleShot",
+        "image": "DravenDoubleShot.png",
+        "maxrank": 5,
+        "name": "Stand Aside",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          90,
+          80
+        ],
+        "id": "DravenRCast",
+        "image": "DravenRCast.png",
+        "maxrank": 3,
+        "name": "Whirling Death",
+        "slot": "R"
+      }
+    ]
+  },
+  "12": {
+    "id": "Alistar",
+    "name": "Alistar",
+    "spells": [
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "Pulverize",
+        "image": "Pulverize.png",
+        "maxrank": 5,
+        "name": "Pulverize",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "Headbutt",
+        "image": "Headbutt.png",
+        "maxrank": 5,
+        "name": "Headbutt",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          11.5,
+          11,
+          10.5,
+          10
+        ],
+        "id": "AlistarE",
+        "image": "AlistarE.png",
+        "maxrank": 5,
+        "name": "Trample",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "FerociousHowl",
+        "image": "FerociousHowl.png",
+        "maxrank": 3,
+        "name": "Unbreakable Will",
+        "slot": "R"
+      }
+    ]
+  },
+  "120": {
+    "id": "Hecarim",
+    "name": "Hecarim",
+    "spells": [
+      {
+        "cooldown": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "id": "HecarimRapidSlash",
+        "image": "HecarimRapidSlash.png",
+        "maxrank": 5,
+        "name": "Rampage",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "id": "HecarimW",
+        "image": "HecarimW.png",
+        "maxrank": 5,
+        "name": "Spirit of Dread",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          20,
+          19,
+          18,
+          17,
+          16
+        ],
+        "id": "HecarimRamp",
+        "image": "HecarimRamp.png",
+        "maxrank": 5,
+        "name": "Devastating Charge",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          140,
+          120,
+          100
+        ],
+        "id": "HecarimUlt",
+        "image": "HecarimUlt.png",
+        "maxrank": 3,
+        "name": "Onslaught of Shadows",
+        "slot": "R"
+      }
+    ]
+  },
+  "121": {
+    "id": "Khazix",
+    "name": "Kha'Zix",
+    "spells": [
+      {
+        "cooldown": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "id": "KhazixQ",
+        "image": "KhazixQ.png",
+        "maxrank": 5,
+        "name": "Taste Their Fear",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "id": "KhazixW",
+        "image": "KhazixW.png",
+        "maxrank": 5,
+        "name": "Void Spike",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          20,
+          18,
+          16,
+          14,
+          12
+        ],
+        "id": "KhazixE",
+        "image": "KhazixE.png",
+        "maxrank": 5,
+        "name": "Leap",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          85,
+          70
+        ],
+        "id": "KhazixR",
+        "image": "KhazixR.png",
+        "maxrank": 3,
+        "name": "Void Assault",
+        "slot": "R"
+      }
+    ]
+  },
+  "122": {
+    "id": "Darius",
+    "name": "Darius",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          7.75,
+          6.5,
+          5.25,
+          4
+        ],
+        "id": "DariusCleave",
+        "image": "DariusCleave.png",
+        "maxrank": 5,
+        "name": "Decimate",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "id": "DariusNoxianTacticsONH",
+        "image": "DariusNoxianTacticsONH.png",
+        "maxrank": 5,
+        "name": "Crippling Strike",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          26,
+          23.5,
+          21,
+          18.5,
+          16
+        ],
+        "id": "DariusAxeGrabCone",
+        "image": "DariusAxeGrabCone.png",
+        "maxrank": 5,
+        "name": "Apprehend",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "DariusExecute",
+        "image": "DariusExecute.png",
+        "maxrank": 3,
+        "name": "Noxian Guillotine",
+        "slot": "R"
+      }
+    ]
+  },
+  "126": {
+    "id": "Jayce",
+    "name": "Jayce",
+    "spells": [
+      {
+        "cooldown": [
+          16,
+          14,
+          12,
+          10,
+          8,
+          6
+        ],
+        "id": "JayceToTheSkies",
+        "image": "JayceToTheSkies.png",
+        "maxrank": 6,
+        "name": "To the Skies! / Shock Blast",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "id": "JayceStaticField",
+        "image": "JayceStaticField.png",
+        "maxrank": 6,
+        "name": "Lightning Field / Hyper Charge",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          20,
+          18,
+          16,
+          14,
+          12,
+          10
+        ],
+        "id": "JayceThunderingBlow",
+        "image": "JayceThunderingBlow.png",
+        "maxrank": 6,
+        "name": "Thundering Blow / Acceleration Gate",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          6
+        ],
+        "id": "JayceStanceHtG",
+        "image": "JayceStanceHtG.png",
+        "maxrank": 1,
+        "name": "Mercury Cannon / Mercury Hammer",
+        "slot": "R"
+      }
+    ]
+  },
+  "127": {
+    "id": "Lissandra",
+    "name": "Lissandra",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          6,
+          5,
+          4,
+          3
+        ],
+        "id": "LissandraQ",
+        "image": "LissandraQ.png",
+        "maxrank": 5,
+        "name": "Ice Shard",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          10,
+          9.5,
+          9,
+          8.5,
+          8
+        ],
+        "id": "LissandraW",
+        "image": "LissandraW.png",
+        "maxrank": 5,
+        "name": "Ring of Frost",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          24,
+          21,
+          18,
+          15,
+          12
+        ],
+        "id": "LissandraE",
+        "image": "LissandraE.png",
+        "maxrank": 5,
+        "name": "Glacial Path",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "LissandraR",
+        "image": "LissandraR.png",
+        "maxrank": 3,
+        "name": "Frozen Tomb",
+        "slot": "R"
+      }
+    ]
+  },
+  "13": {
+    "id": "Ryze",
+    "name": "Ryze",
+    "spells": [
+      {
+        "cooldown": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "id": "RyzeQWrapper",
+        "image": "RyzeQWrapper.png",
+        "maxrank": 5,
+        "name": "Overload",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          11,
+          10.5,
+          10,
+          9.5,
+          9
+        ],
+        "id": "RyzeW",
+        "image": "RyzeW.png",
+        "maxrank": 5,
+        "name": "Rune Prison",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          3.5,
+          3.25,
+          3,
+          2.75,
+          2.5
+        ],
+        "id": "RyzeE",
+        "image": "RyzeE.png",
+        "maxrank": 5,
+        "name": "Spell Flux",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          180,
+          160,
+          140
+        ],
+        "id": "RyzeR",
+        "image": "RyzeR.png",
+        "maxrank": 3,
+        "name": "Realm Warp",
+        "slot": "R"
+      }
+    ]
+  },
+  "131": {
+    "id": "Diana",
+    "name": "Diana",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          7.5,
+          7,
+          6.5,
+          6
+        ],
+        "id": "DianaQ",
+        "image": "DianaQ.png",
+        "maxrank": 5,
+        "name": "Crescent Strike",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          15,
+          13.5,
+          12,
+          10.5,
+          9
+        ],
+        "id": "DianaOrbs",
+        "image": "DianaOrbs.png",
+        "maxrank": 5,
+        "name": "Pale Cascade",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          22,
+          20,
+          18,
+          16,
+          14
+        ],
+        "id": "DianaTeleport",
+        "image": "DianaTeleport.png",
+        "maxrank": 5,
+        "name": "Lunar Rush",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          90,
+          80
+        ],
+        "id": "DianaR",
+        "image": "DianaR.png",
+        "maxrank": 3,
+        "name": "Moonfall",
+        "slot": "R"
+      }
+    ]
+  },
+  "133": {
+    "id": "Quinn",
+    "name": "Quinn",
+    "spells": [
+      {
+        "cooldown": [
+          11,
+          10.5,
+          10,
+          9.5,
+          9
+        ],
+        "id": "QuinnQ",
+        "image": "QuinnQ.png",
+        "maxrank": 5,
+        "name": "Blinding Assault",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          50,
+          45,
+          40,
+          35,
+          30
+        ],
+        "id": "QuinnW",
+        "image": "QuinnW.png",
+        "maxrank": 5,
+        "name": "Heightened Senses",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          11,
+          10,
+          9,
+          8
+        ],
+        "id": "QuinnE",
+        "image": "QuinnE.png",
+        "maxrank": 5,
+        "name": "Vault",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          3,
+          3,
+          3
+        ],
+        "id": "QuinnR",
+        "image": "QuinnR.png",
+        "maxrank": 3,
+        "name": "Behind Enemy Lines",
+        "slot": "R"
+      }
+    ]
+  },
+  "134": {
+    "id": "Syndra",
+    "name": "Syndra",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "id": "SyndraQ",
+        "image": "SyndraQ.png",
+        "maxrank": 5,
+        "name": "Dark Sphere",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          13,
+          12,
+          11,
+          10,
+          9
+        ],
+        "id": "SyndraW",
+        "image": "SyndraW.png",
+        "maxrank": 5,
+        "name": "Force of Will",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          17,
+          16.5,
+          16,
+          15.5,
+          15
+        ],
+        "id": "SyndraE",
+        "image": "SyndraE.png",
+        "maxrank": 5,
+        "name": "Scatter the Weak",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "SyndraR",
+        "image": "SyndraR.png",
+        "maxrank": 3,
+        "name": "Unleashed Power",
+        "slot": "R"
+      }
+    ]
+  },
+  "136": {
+    "id": "AurelionSol",
+    "name": "Aurelion Sol",
+    "spells": [
+      {
+        "cooldown": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "id": "AurelionSolQ",
+        "image": "AurelionSolQ.png",
+        "maxrank": 5,
+        "name": "Breath of Light",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          22,
+          20,
+          18,
+          16,
+          14
+        ],
+        "id": "AurelionSolW",
+        "image": "AurelionSolW.png",
+        "maxrank": 5,
+        "name": "Astral Flight",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "id": "AurelionSolE",
+        "image": "AurelionSolE.png",
+        "maxrank": 5,
+        "name": "Singularity",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          110,
+          100
+        ],
+        "id": "AurelionSolR",
+        "image": "AurelionSolR.png",
+        "maxrank": 3,
+        "name": "Falling Star / The Skies Descend",
+        "slot": "R"
+      }
+    ]
+  },
+  "14": {
+    "id": "Sion",
+    "name": "Sion",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "id": "SionQ",
+        "image": "SionQ.png",
+        "maxrank": 5,
+        "name": "Decimating Smash",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          15,
+          14,
+          13,
+          12,
+          11
+        ],
+        "id": "SionW",
+        "image": "SionW.png",
+        "maxrank": 5,
+        "name": "Soul Furnace",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          11,
+          10,
+          9,
+          8
+        ],
+        "id": "SionE",
+        "image": "SionE.png",
+        "maxrank": 5,
+        "name": "Roar of the Slayer",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          140,
+          100,
+          60
+        ],
+        "id": "SionR",
+        "image": "SionR.png",
+        "maxrank": 3,
+        "name": "Unstoppable Onslaught",
+        "slot": "R"
+      }
+    ]
+  },
+  "141": {
+    "id": "Kayn",
+    "name": "Kayn",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          6.5,
+          6,
+          5.5,
+          5
+        ],
+        "id": "KaynQ",
+        "image": "KaynQ.png",
+        "maxrank": 5,
+        "name": "Reaping Slash",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          13,
+          12,
+          11,
+          10,
+          9
+        ],
+        "id": "KaynW",
+        "image": "KaynW.png",
+        "maxrank": 5,
+        "name": "Blade's Reach",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          21,
+          19,
+          17,
+          15,
+          13
+        ],
+        "id": "KaynE",
+        "image": "KaynE.png",
+        "maxrank": 5,
+        "name": "Shadow Step",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "KaynR",
+        "image": "KaynR.png",
+        "maxrank": 3,
+        "name": "Umbral Trespass",
+        "slot": "R"
+      }
+    ]
+  },
+  "142": {
+    "id": "Zoe",
+    "name": "Zoe",
+    "spells": [
+      {
+        "cooldown": [
+          8.5,
+          8,
+          7.5,
+          7,
+          6.5
+        ],
+        "id": "ZoeQ",
+        "image": "ZoeQ.png",
+        "maxrank": 5,
+        "name": "Paddle Star!",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "id": "ZoeW",
+        "image": "ZoeW.png",
+        "maxrank": 5,
+        "name": "Spell Thief",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          18,
+          17,
+          16,
+          15,
+          14
+        ],
+        "id": "ZoeE",
+        "image": "ZoeE.png",
+        "maxrank": 5,
+        "name": "Sleepy Trouble Bubble",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          11,
+          8,
+          5
+        ],
+        "id": "ZoeR",
+        "image": "ZoeR.png",
+        "maxrank": 3,
+        "name": "Portal Jump",
+        "slot": "R"
+      }
+    ]
+  },
+  "143": {
+    "id": "Zyra",
+    "name": "Zyra",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          6.5,
+          6,
+          5.5,
+          5
+        ],
+        "id": "ZyraQ",
+        "image": "ZyraQ.png",
+        "maxrank": 5,
+        "name": "Deadly Spines",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "id": "ZyraW",
+        "image": "ZyraW.png",
+        "maxrank": 5,
+        "name": "Rampant Growth",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        "id": "ZyraE",
+        "image": "ZyraE.png",
+        "maxrank": 5,
+        "name": "Grasping Roots",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          110,
+          100,
+          90
+        ],
+        "id": "ZyraR",
+        "image": "ZyraR.png",
+        "maxrank": 3,
+        "name": "Stranglethorns",
+        "slot": "R"
+      }
+    ]
+  },
+  "145": {
+    "id": "Kaisa",
+    "name": "Kai'Sa",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "id": "KaisaQ",
+        "image": "KaisaQ.png",
+        "maxrank": 5,
+        "name": "Icathian Rain",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          20,
+          18.5,
+          17,
+          15.5,
+          14
+        ],
+        "id": "KaisaW",
+        "image": "KaisaW.png",
+        "maxrank": 5,
+        "name": "Void Seeker",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          14.5,
+          13,
+          11.5,
+          10
+        ],
+        "id": "KaisaE",
+        "image": "KaisaE.png",
+        "maxrank": 5,
+        "name": "Supercharge",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          130,
+          100,
+          70
+        ],
+        "id": "KaisaR",
+        "image": "KaisaR.png",
+        "maxrank": 3,
+        "name": "Killer Instinct",
+        "slot": "R"
+      }
+    ]
+  },
+  "147": {
+    "id": "Seraphine",
+    "name": "Seraphine",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          7.5,
+          7,
+          6.5,
+          6
+        ],
+        "id": "SeraphineQ",
+        "image": "SeraphineQ.png",
+        "maxrank": 5,
+        "name": "High Note",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          22,
+          22,
+          22,
+          22,
+          22
+        ],
+        "id": "SeraphineW",
+        "image": "SeraphineW.png",
+        "maxrank": 5,
+        "name": "Surround Sound",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        "id": "SeraphineE",
+        "image": "SeraphineE.png",
+        "maxrank": 5,
+        "name": "Beat Drop",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          160,
+          140,
+          120
+        ],
+        "id": "SeraphineR",
+        "image": "SeraphineR.png",
+        "maxrank": 3,
+        "name": "Encore",
+        "slot": "R"
+      }
+    ]
+  },
+  "15": {
+    "id": "Sivir",
+    "name": "Sivir",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9.5,
+          9,
+          8.5,
+          8
+        ],
+        "id": "SivirQ",
+        "image": "SivirQ.png",
+        "maxrank": 5,
+        "name": "Boomerang Blade",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "id": "SivirW",
+        "image": "SivirW.png",
+        "maxrank": 5,
+        "name": "Ricochet",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          24,
+          22.5,
+          21,
+          19.5,
+          18
+        ],
+        "id": "SivirE",
+        "image": "SivirE.png",
+        "maxrank": 5,
+        "name": "Spell Shield",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "SivirR",
+        "image": "SivirR.png",
+        "maxrank": 3,
+        "name": "On The Hunt",
+        "slot": "R"
+      }
+    ]
+  },
+  "150": {
+    "id": "Gnar",
+    "name": "Gnar",
+    "spells": [
+      {
+        "cooldown": [
+          16,
+          14.5,
+          13,
+          11.5,
+          10
+        ],
+        "id": "GnarQ",
+        "image": "GnarQ.png",
+        "maxrank": 5,
+        "name": "Boomerang Throw / Boulder Toss",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "id": "GnarW",
+        "image": "GnarW.png",
+        "maxrank": 5,
+        "name": "Hyper / Wallop",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          22,
+          19.5,
+          17,
+          14.5,
+          12
+        ],
+        "id": "GnarE",
+        "image": "GnarE.png",
+        "maxrank": 5,
+        "name": "Hop / Crunch",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          90,
+          60,
+          30
+        ],
+        "id": "GnarR",
+        "image": "GnarR.png",
+        "maxrank": 3,
+        "name": "GNAR!",
+        "slot": "R"
+      }
+    ]
+  },
+  "154": {
+    "id": "Zac",
+    "name": "Zac",
+    "spells": [
+      {
+        "cooldown": [
+          14,
+          12.5,
+          11,
+          9.5,
+          8
+        ],
+        "id": "ZacQ",
+        "image": "ZacQ.png",
+        "maxrank": 5,
+        "name": "Stretching Strikes",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "id": "ZacW",
+        "image": "ZacW.png",
+        "maxrank": 5,
+        "name": "Unstable Matter",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          21,
+          18,
+          15,
+          12,
+          9
+        ],
+        "id": "ZacE",
+        "image": "ZacE.png",
+        "maxrank": 5,
+        "name": "Elastic Slingshot",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          105,
+          90
+        ],
+        "id": "ZacR",
+        "image": "ZacR.png",
+        "maxrank": 3,
+        "name": "Let's Bounce!",
+        "slot": "R"
+      }
+    ]
+  },
+  "157": {
+    "id": "Yasuo",
+    "name": "Yasuo",
+    "spells": [
+      {
+        "cooldown": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "id": "YasuoQ1Wrapper",
+        "image": "YasuoQ1Wrapper.png",
+        "maxrank": 5,
+        "name": "Steel Tempest",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          25,
+          23,
+          21,
+          19,
+          17
+        ],
+        "id": "YasuoW",
+        "image": "YasuoW.png",
+        "maxrank": 5,
+        "name": "Wind Wall",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          0.5,
+          0.4,
+          0.3,
+          0.2,
+          0.1
+        ],
+        "id": "YasuoE",
+        "image": "YasuoE.png",
+        "maxrank": 5,
+        "name": "Sweeping Blade",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          70,
+          50,
+          30
+        ],
+        "id": "YasuoR",
+        "image": "YasuoR.png",
+        "maxrank": 3,
+        "name": "Last Breath",
+        "slot": "R"
+      }
+    ]
+  },
+  "16": {
+    "id": "Soraka",
+    "name": "Soraka",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          7,
+          6,
+          5,
+          4
+        ],
+        "id": "SorakaQ",
+        "image": "SorakaQ.png",
+        "maxrank": 5,
+        "name": "Starcall",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          6,
+          5,
+          4,
+          3,
+          2
+        ],
+        "id": "SorakaW",
+        "image": "SorakaW.png",
+        "maxrank": 5,
+        "name": "Astral Infusion",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          20,
+          19,
+          18,
+          17,
+          16
+        ],
+        "id": "SorakaE",
+        "image": "SorakaE.png",
+        "maxrank": 5,
+        "name": "Equinox",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          150,
+          135,
+          120
+        ],
+        "id": "SorakaR",
+        "image": "SorakaR.png",
+        "maxrank": 3,
+        "name": "Wish",
+        "slot": "R"
+      }
+    ]
+  },
+  "161": {
+    "id": "Velkoz",
+    "name": "Vel'Koz",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "id": "VelkozQ",
+        "image": "VelkozQ.png",
+        "maxrank": 5,
+        "name": "Plasma Fission",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          1.5,
+          1.5,
+          1.5,
+          1.5,
+          1.5
+        ],
+        "id": "VelkozW",
+        "image": "VelkozW.png",
+        "maxrank": 5,
+        "name": "Void Rift",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          11.5,
+          11,
+          10.5,
+          10
+        ],
+        "id": "VelkozE",
+        "image": "VelkozE.png",
+        "maxrank": 5,
+        "name": "Tectonic Disruption",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          90,
+          80
+        ],
+        "id": "VelkozR",
+        "image": "VelkozR.png",
+        "maxrank": 3,
+        "name": "Life Form Disintegration Ray",
+        "slot": "R"
+      }
+    ]
+  },
+  "163": {
+    "id": "Taliyah",
+    "name": "Taliyah",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          6,
+          5,
+          4,
+          3
+        ],
+        "id": "TaliyahQ",
+        "image": "TaliyahQ.png",
+        "maxrank": 5,
+        "name": "Threaded Volley",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          12.5,
+          11,
+          9.5,
+          8
+        ],
+        "id": "TaliyahWVC",
+        "image": "TaliyahWVC.png",
+        "maxrank": 5,
+        "name": "Seismic Shove",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "id": "TaliyahE",
+        "image": "TaliyahE.png",
+        "maxrank": 5,
+        "name": "Unraveled Earth",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          180,
+          150,
+          120
+        ],
+        "id": "TaliyahR",
+        "image": "TaliyahR.png",
+        "maxrank": 3,
+        "name": "Weaver's Wall",
+        "slot": "R"
+      }
+    ]
+  },
+  "164": {
+    "id": "Camille",
+    "name": "Camille",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          8,
+          7,
+          6,
+          5
+        ],
+        "id": "CamilleQ",
+        "image": "CamilleQ.png",
+        "maxrank": 5,
+        "name": "Precision Protocol",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          12,
+          11.5,
+          11,
+          10.5,
+          10
+        ],
+        "id": "CamilleW",
+        "image": "CamilleW.png",
+        "maxrank": 5,
+        "name": "Tactical Sweep",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          15,
+          14,
+          13,
+          12
+        ],
+        "id": "CamilleE",
+        "image": "CamilleE.png",
+        "maxrank": 5,
+        "name": "Hookshot",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          140,
+          115,
+          90
+        ],
+        "id": "CamilleR",
+        "image": "CamilleR.png",
+        "maxrank": 3,
+        "name": "The Hextech Ultimatum",
+        "slot": "R"
+      }
+    ]
+  },
+  "166": {
+    "id": "Akshan",
+    "name": "Akshan",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          8,
+          7,
+          6,
+          5
+        ],
+        "id": "AkshanQ",
+        "image": "AkshanQ.png",
+        "maxrank": 5,
+        "name": "Avengerang",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          18,
+          14,
+          10,
+          6,
+          2
+        ],
+        "id": "AkshanW",
+        "image": "AkshanW.png",
+        "maxrank": 5,
+        "name": "Going Rogue",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          18,
+          16.5,
+          15,
+          13.5,
+          12
+        ],
+        "id": "AkshanE",
+        "image": "AkshanE.png",
+        "maxrank": 5,
+        "name": "Heroic Swing",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          85,
+          70
+        ],
+        "id": "AkshanR",
+        "image": "AkshanR.png",
+        "maxrank": 3,
+        "name": "Comeuppance",
+        "slot": "R"
+      }
+    ]
+  },
+  "17": {
+    "id": "Teemo",
+    "name": "Teemo",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "id": "TeemoQ",
+        "image": "TeemoQ.png",
+        "maxrank": 5,
+        "name": "Blinding Dart",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "id": "TeemoW",
+        "image": "TeemoW.png",
+        "maxrank": 5,
+        "name": "Move Quick",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "id": "TeemoE",
+        "image": "TeemoE.png",
+        "maxrank": 5,
+        "name": "Toxic Shot",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "id": "TeemoR",
+        "image": "TeemoR.png",
+        "maxrank": 3,
+        "name": "Noxious Trap",
+        "slot": "R"
+      }
+    ]
+  },
+  "18": {
+    "id": "Tristana",
+    "name": "Tristana",
+    "spells": [
+      {
+        "cooldown": [
+          20,
+          19,
+          18,
+          17,
+          16
+        ],
+        "id": "TristanaQ",
+        "image": "TristanaQ.png",
+        "maxrank": 5,
+        "name": "Rapid Fire",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          22,
+          20,
+          18,
+          16,
+          14
+        ],
+        "id": "TristanaW",
+        "image": "TristanaW.png",
+        "maxrank": 5,
+        "name": "Rocket Jump",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          15.5,
+          15,
+          14.5,
+          14
+        ],
+        "id": "TristanaE",
+        "image": "TristanaE.png",
+        "maxrank": 5,
+        "name": "Explosive Charge",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          100,
+          100
+        ],
+        "id": "TristanaR",
+        "image": "TristanaR.png",
+        "maxrank": 3,
+        "name": "Buster Shot",
+        "slot": "R"
+      }
+    ]
+  },
+  "19": {
+    "id": "Warwick",
+    "name": "Warwick",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          7.5,
+          7,
+          6.5,
+          6
+        ],
+        "id": "WarwickQ",
+        "image": "WarwickQ.png",
+        "maxrank": 5,
+        "name": "Jaws of the Beast",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          80,
+          70,
+          60,
+          50,
+          40
+        ],
+        "id": "WarwickW",
+        "image": "WarwickW.png",
+        "maxrank": 5,
+        "name": "Blood Hunt",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          15,
+          14,
+          13,
+          12,
+          11
+        ],
+        "id": "WarwickE",
+        "image": "WarwickE.png",
+        "maxrank": 5,
+        "name": "Primal Howl",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          110,
+          90,
+          70
+        ],
+        "id": "WarwickR",
+        "image": "WarwickR.png",
+        "maxrank": 3,
+        "name": "Infinite Duress",
+        "slot": "R"
+      }
+    ]
+  },
+  "2": {
+    "id": "Olaf",
+    "name": "Olaf",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "id": "OlafAxeThrowCast",
+        "image": "OlafAxeThrowCast.png",
+        "maxrank": 5,
+        "name": "Undertow",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          16,
+          15,
+          14,
+          13,
+          12
+        ],
+        "id": "OlafFrenziedStrikes",
+        "image": "OlafFrenziedStrikes.png",
+        "maxrank": 5,
+        "name": "Tough It Out",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          11,
+          10,
+          9,
+          8,
+          7
+        ],
+        "id": "OlafRecklessStrike",
+        "image": "OlafRecklessStrike.png",
+        "maxrank": 5,
+        "name": "Reckless Swing",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          90,
+          80
+        ],
+        "id": "OlafRagnarok",
+        "image": "OlafRagnarok.png",
+        "maxrank": 3,
+        "name": "Ragnarok",
+        "slot": "R"
+      }
+    ]
+  },
+  "20": {
+    "id": "Nunu",
+    "name": "Nunu & Willump",
+    "spells": [
+      {
+        "cooldown": [
+          13,
+          12,
+          11,
+          10,
+          9
+        ],
+        "id": "NunuQ",
+        "image": "NunuQ.png",
+        "maxrank": 5,
+        "name": "Consume",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "id": "NunuW",
+        "image": "NunuW.png",
+        "maxrank": 5,
+        "name": "Biggest Snowball Ever!",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "NunuE",
+        "image": "NunuE.png",
+        "maxrank": 5,
+        "name": "Snowball Barrage",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          110,
+          100,
+          90
+        ],
+        "id": "NunuR",
+        "image": "NunuR.png",
+        "maxrank": 3,
+        "name": "Absolute Zero",
+        "slot": "R"
+      }
+    ]
+  },
+  "200": {
+    "id": "Belveth",
+    "name": "Bel'Veth",
+    "spells": [
+      {
+        "cooldown": [
+          4,
+          3.25,
+          2.5,
+          1.75,
+          1
+        ],
+        "id": "BelvethQ",
+        "image": "BelvethQ.png",
+        "maxrank": 5,
+        "name": "Void Surge",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          12,
+          11,
+          10,
+          9,
+          8
+        ],
+        "id": "BelvethW",
+        "image": "BelvethW.png",
+        "maxrank": 5,
+        "name": "Above and Below",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          24,
+          21,
+          18,
+          15,
+          12
+        ],
+        "id": "BelvethE",
+        "image": "BelvethE.png",
+        "maxrank": 5,
+        "name": "Royal Maelstrom",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          1,
+          1,
+          1
+        ],
+        "id": "BelvethR",
+        "image": "BelvethR.png",
+        "maxrank": 3,
+        "name": "Endless Banquet",
+        "slot": "R"
+      }
+    ]
+  },
+  "201": {
+    "id": "Braum",
+    "name": "Braum",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          7.5,
+          7,
+          6.5,
+          6
+        ],
+        "id": "BraumQ",
+        "image": "BraumQ.png",
+        "maxrank": 5,
+        "name": "Winter's Bite",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          12,
+          11,
+          10,
+          9,
+          8
+        ],
+        "id": "BraumW",
+        "image": "BraumW.png",
+        "maxrank": 5,
+        "name": "Stand Behind Me",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          14,
+          12,
+          10,
+          8
+        ],
+        "id": "BraumE",
+        "image": "BraumE.png",
+        "maxrank": 5,
+        "name": "Unbreakable",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          130,
+          115,
+          100
+        ],
+        "id": "BraumRWrapper",
+        "image": "BraumRWrapper.png",
+        "maxrank": 3,
+        "name": "Glacial Fissure",
+        "slot": "R"
+      }
+    ]
+  },
+  "202": {
+    "id": "Jhin",
+    "name": "Jhin",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          6.5,
+          6,
+          5.5,
+          5
+        ],
+        "id": "JhinQ",
+        "image": "JhinQ.png",
+        "maxrank": 5,
+        "name": "Dancing Grenade",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "id": "JhinW",
+        "image": "JhinW.png",
+        "maxrank": 5,
+        "name": "Deadly Flourish",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "id": "JhinE",
+        "image": "JhinE.png",
+        "maxrank": 5,
+        "name": "Captive Audience",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          105,
+          90
+        ],
+        "id": "JhinR",
+        "image": "JhinR.png",
+        "maxrank": 3,
+        "name": "Curtain Call",
+        "slot": "R"
+      }
+    ]
+  },
+  "203": {
+    "id": "Kindred",
+    "name": "Kindred",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "id": "KindredQ",
+        "image": "KindredQ.png",
+        "maxrank": 5,
+        "name": "Dance of Arrows",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          18,
+          17,
+          16,
+          15,
+          14
+        ],
+        "id": "KindredW",
+        "image": "KindredW.png",
+        "maxrank": 5,
+        "name": "Wolf's Frenzy",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          14,
+          12.5,
+          11,
+          9.5,
+          8
+        ],
+        "id": "KindredEWrapper",
+        "image": "KindredEWrapper.png",
+        "maxrank": 5,
+        "name": "Mounting Dread",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          160,
+          140,
+          120
+        ],
+        "id": "KindredR",
+        "image": "KindredR.png",
+        "maxrank": 3,
+        "name": "Lamb's Respite",
+        "slot": "R"
+      }
+    ]
+  },
+  "21": {
+    "id": "MissFortune",
+    "name": "Miss Fortune",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          6,
+          5,
+          4,
+          3
+        ],
+        "id": "MissFortuneRicochetShot",
+        "image": "MissFortuneRicochetShot.png",
+        "maxrank": 5,
+        "name": "Double Up",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "id": "MissFortuneViciousStrikes",
+        "image": "MissFortuneViciousStrikes.png",
+        "maxrank": 5,
+        "name": "Strut",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          18,
+          17,
+          16,
+          15,
+          14
+        ],
+        "id": "MissFortuneScattershot",
+        "image": "MissFortuneScattershot.png",
+        "maxrank": 5,
+        "name": "Make It Rain",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          110,
+          100
+        ],
+        "id": "MissFortuneBulletTime",
+        "image": "MissFortuneBulletTime.png",
+        "maxrank": 3,
+        "name": "Bullet Time",
+        "slot": "R"
+      }
+    ]
+  },
+  "22": {
+    "id": "Ashe",
+    "name": "Ashe",
+    "spells": [
+      {
+        "cooldown": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "id": "AsheQ",
+        "image": "AsheQ.png",
+        "maxrank": 5,
+        "name": "Ranger's Focus",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          18,
+          14.5,
+          11,
+          7.5,
+          4
+        ],
+        "id": "Volley",
+        "image": "Volley.png",
+        "maxrank": 5,
+        "name": "Volley",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "id": "AsheSpiritOfTheHawk",
+        "image": "AsheSpiritOfTheHawk.png",
+        "maxrank": 5,
+        "name": "Hawkshot",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          80,
+          60
+        ],
+        "id": "EnchantedCrystalArrow",
+        "image": "EnchantedCrystalArrow.png",
+        "maxrank": 3,
+        "name": "Enchanted Crystal Arrow",
+        "slot": "R"
+      }
+    ]
+  },
+  "221": {
+    "id": "Zeri",
+    "name": "Zeri",
+    "spells": [
+      {
+        "cooldown": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "id": "ZeriQ",
+        "image": "ZeriQ.png",
+        "maxrank": 5,
+        "name": "Burst Fire",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          12,
+          11,
+          10,
+          9,
+          8
+        ],
+        "id": "ZeriW",
+        "image": "ZeriW.png",
+        "maxrank": 5,
+        "name": "Ultrashock Laser",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          24,
+          22.5,
+          21,
+          19.5,
+          18
+        ],
+        "id": "ZeriE",
+        "image": "ZeriE.png",
+        "maxrank": 5,
+        "name": "Spark Surge",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          80,
+          75,
+          70
+        ],
+        "id": "ZeriR",
+        "image": "ZeriR.png",
+        "maxrank": 3,
+        "name": "Lightning Crash",
+        "slot": "R"
+      }
+    ]
+  },
+  "222": {
+    "id": "Jinx",
+    "name": "Jinx",
+    "spells": [
+      {
+        "cooldown": [
+          0.9,
+          0.9,
+          0.9,
+          0.9,
+          0.9
+        ],
+        "id": "JinxQ",
+        "image": "JinxQ.png",
+        "maxrank": 5,
+        "name": "Switcheroo!",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          8,
+          7,
+          6,
+          5,
+          4
+        ],
+        "id": "JinxW",
+        "image": "JinxW.png",
+        "maxrank": 5,
+        "name": "Zap!",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          24,
+          20.5,
+          17,
+          13.5,
+          10
+        ],
+        "id": "JinxE",
+        "image": "JinxE.png",
+        "maxrank": 5,
+        "name": "Flame Chompers!",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          85,
+          65,
+          45
+        ],
+        "id": "JinxR",
+        "image": "JinxR.png",
+        "maxrank": 3,
+        "name": "Super Mega Death Rocket!",
+        "slot": "R"
+      }
+    ]
+  },
+  "223": {
+    "id": "TahmKench",
+    "name": "Tahm Kench",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          6.5,
+          6,
+          5.5,
+          5
+        ],
+        "id": "TahmKenchQ",
+        "image": "TahmKenchQ.png",
+        "maxrank": 5,
+        "name": "Tongue Lash",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          21,
+          20,
+          19,
+          18,
+          17
+        ],
+        "id": "TahmKenchW",
+        "image": "TahmKenchW.png",
+        "maxrank": 5,
+        "name": "Abyssal Dive",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "id": "TahmKenchE",
+        "image": "TahmKenchE.png",
+        "maxrank": 5,
+        "name": "Thick Skin",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          0,
+          0,
+          0
+        ],
+        "id": "TahmKenchRWrapper",
+        "image": "TahmKenchRWrapper.png",
+        "maxrank": 3,
+        "name": "Devour",
+        "slot": "R"
+      }
+    ]
+  },
+  "23": {
+    "id": "Tryndamere",
+    "name": "Tryndamere",
+    "spells": [
+      {
+        "cooldown": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "id": "TryndamereQ",
+        "image": "TryndamereQ.png",
+        "maxrank": 5,
+        "name": "Bloodlust",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "id": "TryndamereW",
+        "image": "TryndamereW.png",
+        "maxrank": 5,
+        "name": "Mocking Shout",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          11,
+          10,
+          9,
+          8
+        ],
+        "id": "TryndamereE",
+        "image": "TryndamereE.png",
+        "maxrank": 5,
+        "name": "Spinning Slash",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "UndyingRage",
+        "image": "UndyingRage.png",
+        "maxrank": 3,
+        "name": "Undying Rage",
+        "slot": "R"
+      }
+    ]
+  },
+  "233": {
+    "id": "Briar",
+    "name": "Briar",
+    "spells": [
+      {
+        "cooldown": [
+          13,
+          12,
+          11,
+          10,
+          9
+        ],
+        "id": "BriarQ",
+        "image": "BriarQ.png",
+        "maxrank": 5,
+        "name": "Head Rush",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "BriarW",
+        "image": "BriarW.png",
+        "maxrank": 5,
+        "name": "Blood Frenzy / Snack Attack",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "id": "BriarE",
+        "image": "BriarE.png",
+        "maxrank": 5,
+        "name": "Chilling Scream",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "BriarR",
+        "image": "BriarR.png",
+        "maxrank": 3,
+        "name": "Certain Death",
+        "slot": "R"
+      }
+    ]
+  },
+  "234": {
+    "id": "Viego",
+    "name": "Viego",
+    "spells": [
+      {
+        "cooldown": [
+          5,
+          4.5,
+          4,
+          3.5,
+          3
+        ],
+        "id": "ViegoQ",
+        "image": "ViegoQ.png",
+        "maxrank": 5,
+        "name": "Blade of the Ruined King",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "id": "ViegoW",
+        "image": "ViegoW.png",
+        "maxrank": 5,
+        "name": "Spectral Maw",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          14,
+          12,
+          10,
+          8,
+          6
+        ],
+        "id": "ViegoE",
+        "image": "ViegoE.png",
+        "maxrank": 5,
+        "name": "Harrowed Path",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "ViegoR",
+        "image": "ViegoR.png",
+        "maxrank": 3,
+        "name": "Heartbreaker",
+        "slot": "R"
+      }
+    ]
+  },
+  "235": {
+    "id": "Senna",
+    "name": "Senna",
+    "spells": [
+      {
+        "cooldown": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "id": "SennaQ",
+        "image": "SennaQ.png",
+        "maxrank": 5,
+        "name": "Piercing Darkness",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        "id": "SennaW",
+        "image": "SennaW.png",
+        "maxrank": 5,
+        "name": "Last Embrace",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          26,
+          24.5,
+          23,
+          21.5,
+          20
+        ],
+        "id": "SennaE",
+        "image": "SennaE.png",
+        "maxrank": 5,
+        "name": "Curse of the Black Mist",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          140,
+          120,
+          100
+        ],
+        "id": "SennaR",
+        "image": "SennaR.png",
+        "maxrank": 3,
+        "name": "Dawning Shadow",
+        "slot": "R"
+      }
+    ]
+  },
+  "236": {
+    "id": "Lucian",
+    "name": "Lucian",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          8,
+          7,
+          6,
+          5
+        ],
+        "id": "LucianQ",
+        "image": "LucianQ.png",
+        "maxrank": 5,
+        "name": "Piercing Light",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "LucianW",
+        "image": "LucianW.png",
+        "maxrank": 5,
+        "name": "Ardent Blaze",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          15.5,
+          15,
+          14.5,
+          14
+        ],
+        "id": "LucianE",
+        "image": "LucianE.png",
+        "maxrank": 5,
+        "name": "Relentless Pursuit",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          110,
+          100,
+          90
+        ],
+        "id": "LucianR",
+        "image": "LucianR.png",
+        "maxrank": 3,
+        "name": "The Culling",
+        "slot": "R"
+      }
+    ]
+  },
+  "238": {
+    "id": "Zed",
+    "name": "Zed",
+    "spells": [
+      {
+        "cooldown": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "id": "ZedQ",
+        "image": "ZedQ.png",
+        "maxrank": 5,
+        "name": "Razor Shuriken",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          20,
+          19,
+          18,
+          17,
+          16
+        ],
+        "id": "ZedW",
+        "image": "ZedW.png",
+        "maxrank": 5,
+        "name": "Living Shadow",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          5,
+          4.5,
+          4,
+          3.5,
+          3
+        ],
+        "id": "ZedE",
+        "image": "ZedE.png",
+        "maxrank": 5,
+        "name": "Shadow Slash",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          110,
+          100
+        ],
+        "id": "ZedR",
+        "image": "ZedR.png",
+        "maxrank": 3,
+        "name": "Death Mark",
+        "slot": "R"
+      }
+    ]
+  },
+  "24": {
+    "id": "Jax",
+    "name": "Jax",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          7.5,
+          7,
+          6.5,
+          6
+        ],
+        "id": "JaxQ",
+        "image": "JaxQ.png",
+        "maxrank": 5,
+        "name": "Leap Strike",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          7,
+          6,
+          5,
+          4,
+          3
+        ],
+        "id": "JaxW",
+        "image": "JaxW.png",
+        "maxrank": 5,
+        "name": "Empower",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          17,
+          15,
+          13,
+          11,
+          9
+        ],
+        "id": "JaxE",
+        "image": "JaxE.png",
+        "maxrank": 5,
+        "name": "Counter Strike",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          110,
+          100,
+          90
+        ],
+        "id": "JaxR",
+        "image": "JaxR.png",
+        "maxrank": 3,
+        "name": "Grandmaster-at-Arms",
+        "slot": "R"
+      }
+    ]
+  },
+  "240": {
+    "id": "Kled",
+    "name": "Kled",
+    "spells": [
+      {
+        "cooldown": [
+          11,
+          10,
+          9,
+          8,
+          7
+        ],
+        "id": "KledQ",
+        "image": "KledQ.png",
+        "maxrank": 5,
+        "name": "Bear Trap on a Rope",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          13,
+          12,
+          11,
+          10,
+          9
+        ],
+        "id": "KledW",
+        "image": "KledW.png",
+        "maxrank": 5,
+        "name": "Violent Tendencies",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          13,
+          12,
+          11,
+          10,
+          9
+        ],
+        "id": "KledE",
+        "image": "KledE.png",
+        "maxrank": 5,
+        "name": "Jousting",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          140,
+          125,
+          110
+        ],
+        "id": "KledR",
+        "image": "KledR.png",
+        "maxrank": 3,
+        "name": "Chaaaaaaaarge!!!",
+        "slot": "R"
+      }
+    ]
+  },
+  "245": {
+    "id": "Ekko",
+    "name": "Ekko",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          8.5,
+          8,
+          7.5,
+          7
+        ],
+        "id": "EkkoQ",
+        "image": "EkkoQ.png",
+        "maxrank": 5,
+        "name": "Timewinder",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          22,
+          20,
+          18,
+          16,
+          14
+        ],
+        "id": "EkkoW",
+        "image": "EkkoW.png",
+        "maxrank": 5,
+        "name": "Parallel Convergence",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          9,
+          8.5,
+          8,
+          7.5,
+          7
+        ],
+        "id": "EkkoE",
+        "image": "EkkoE.png",
+        "maxrank": 5,
+        "name": "Phase Dive",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          110,
+          80,
+          50
+        ],
+        "id": "EkkoR",
+        "image": "EkkoR.png",
+        "maxrank": 3,
+        "name": "Chronobreak",
+        "slot": "R"
+      }
+    ]
+  },
+  "246": {
+    "id": "Qiyana",
+    "name": "Qiyana",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "id": "QiyanaQ",
+        "image": "QiyanaQ.png",
+        "maxrank": 5,
+        "name": "Elemental Wrath / Edge of Ixtal",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "id": "QiyanaW",
+        "image": "QiyanaW.png",
+        "maxrank": 5,
+        "name": "Terrashape",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          11,
+          10,
+          9,
+          8,
+          7
+        ],
+        "id": "QiyanaE",
+        "image": "QiyanaE.png",
+        "maxrank": 5,
+        "name": "Audacity",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          120,
+          120
+        ],
+        "id": "QiyanaR",
+        "image": "QiyanaR.png",
+        "maxrank": 3,
+        "name": "Supreme Display of Talent",
+        "slot": "R"
+      }
+    ]
+  },
+  "25": {
+    "id": "Morgana",
+    "name": "Morgana",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "id": "MorganaQ",
+        "image": "MorganaQ.png",
+        "maxrank": 5,
+        "name": "Dark Binding",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "id": "MorganaW",
+        "image": "MorganaW.png",
+        "maxrank": 5,
+        "name": "Tormented Shadow",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          26,
+          23.5,
+          21,
+          18.5,
+          16
+        ],
+        "id": "MorganaE",
+        "image": "MorganaE.png",
+        "maxrank": 5,
+        "name": "Black Shield",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          110,
+          100
+        ],
+        "id": "MorganaR",
+        "image": "MorganaR.png",
+        "maxrank": 3,
+        "name": "Soul Shackles",
+        "slot": "R"
+      }
+    ]
+  },
+  "254": {
+    "id": "Vi",
+    "name": "Vi",
+    "spells": [
+      {
+        "cooldown": [
+          12,
+          10.5,
+          9,
+          7.5,
+          6
+        ],
+        "id": "ViQ",
+        "image": "ViQ.png",
+        "maxrank": 5,
+        "name": "Vault Breaker",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "id": "ViW",
+        "image": "ViW.png",
+        "maxrank": 5,
+        "name": "Denting Blows",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "id": "ViE",
+        "image": "ViE.png",
+        "maxrank": 5,
+        "name": "Relentless Force",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          140,
+          115,
+          90
+        ],
+        "id": "ViR",
+        "image": "ViR.png",
+        "maxrank": 3,
+        "name": "Cease and Desist",
+        "slot": "R"
+      }
+    ]
+  },
+  "26": {
+    "id": "Zilean",
+    "name": "Zilean",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9.5,
+          9,
+          8.5,
+          8
+        ],
+        "id": "ZileanQ",
+        "image": "ZileanQ.png",
+        "maxrank": 5,
+        "name": "Time Bomb",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          12,
+          10,
+          8,
+          6
+        ],
+        "id": "ZileanW",
+        "image": "ZileanW.png",
+        "maxrank": 5,
+        "name": "Rewind",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "id": "TimeWarp",
+        "image": "TimeWarp.png",
+        "maxrank": 5,
+        "name": "Time Warp",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          90,
+          60
+        ],
+        "id": "ChronoShift",
+        "image": "ChronoShift.png",
+        "maxrank": 3,
+        "name": "Chronoshift",
+        "slot": "R"
+      }
+    ]
+  },
+  "266": {
+    "id": "Aatrox",
+    "name": "Aatrox",
+    "spells": [
+      {
+        "cooldown": [
+          14,
+          12,
+          10,
+          8,
+          6
+        ],
+        "id": "AatroxQ",
+        "image": "AatroxQ.png",
+        "maxrank": 5,
+        "name": "The Darkin Blade",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          18,
+          16.5,
+          15,
+          13.5,
+          12
+        ],
+        "id": "AatroxW",
+        "image": "AatroxW.png",
+        "maxrank": 5,
+        "name": "Infernal Chains",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          9,
+          8,
+          7,
+          6,
+          5
+        ],
+        "id": "AatroxE",
+        "image": "AatroxE.png",
+        "maxrank": 5,
+        "name": "Umbral Dash",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "AatroxR",
+        "image": "AatroxR.png",
+        "maxrank": 3,
+        "name": "World Ender",
+        "slot": "R"
+      }
+    ]
+  },
+  "267": {
+    "id": "Nami",
+    "name": "Nami",
+    "spells": [
+      {
+        "cooldown": [
+          12,
+          11,
+          10,
+          9,
+          8
+        ],
+        "id": "NamiQ",
+        "image": "NamiQ.png",
+        "maxrank": 5,
+        "name": "Aqua Prison",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "id": "NamiW",
+        "image": "NamiW.png",
+        "maxrank": 5,
+        "name": "Ebb and Flow",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        "id": "NamiE",
+        "image": "NamiE.png",
+        "maxrank": 5,
+        "name": "Tidecaller's Blessing",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          110,
+          100
+        ],
+        "id": "NamiR",
+        "image": "NamiR.png",
+        "maxrank": 3,
+        "name": "Tidal Wave",
+        "slot": "R"
+      }
+    ]
+  },
+  "268": {
+    "id": "Azir",
+    "name": "Azir",
+    "spells": [
+      {
+        "cooldown": [
+          14,
+          12,
+          10,
+          8,
+          6
+        ],
+        "id": "AzirQWrapper",
+        "image": "AzirQWrapper.png",
+        "maxrank": 5,
+        "name": "Conquering Sands",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          1.5,
+          1.5,
+          1.5,
+          1.5,
+          1.5
+        ],
+        "id": "AzirW",
+        "image": "AzirW.png",
+        "maxrank": 5,
+        "name": "Arise!",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          22,
+          20.5,
+          19,
+          17.5,
+          16
+        ],
+        "id": "AzirEWrapper",
+        "image": "AzirEWrapper.png",
+        "maxrank": 5,
+        "name": "Shifting Sands",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          105,
+          90
+        ],
+        "id": "AzirR",
+        "image": "AzirR.png",
+        "maxrank": 3,
+        "name": "Emperor's Divide",
+        "slot": "R"
+      }
+    ]
+  },
+  "27": {
+    "id": "Singed",
+    "name": "Singed",
+    "spells": [
+      {
+        "cooldown": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "id": "PoisonTrail",
+        "image": "PoisonTrail.png",
+        "maxrank": 5,
+        "name": "Poison Trail",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          17,
+          16,
+          15,
+          14,
+          13
+        ],
+        "id": "MegaAdhesive",
+        "image": "MegaAdhesive.png",
+        "maxrank": 5,
+        "name": "Mega Adhesive",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          10,
+          9.5,
+          9,
+          8.5,
+          8
+        ],
+        "id": "Fling",
+        "image": "Fling.png",
+        "maxrank": 5,
+        "name": "Fling",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          100,
+          100
+        ],
+        "id": "InsanityPotion",
+        "image": "InsanityPotion.png",
+        "maxrank": 3,
+        "name": "Insanity Potion",
+        "slot": "R"
+      }
+    ]
+  },
+  "28": {
+    "id": "Evelynn",
+    "name": "Evelynn",
+    "spells": [
+      {
+        "cooldown": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "id": "EvelynnQ",
+        "image": "EvelynnQ.png",
+        "maxrank": 5,
+        "name": "Hate Spike",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          15,
+          14,
+          13,
+          12,
+          11
+        ],
+        "id": "EvelynnW",
+        "image": "EvelynnW.png",
+        "maxrank": 5,
+        "name": "Allure",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "id": "EvelynnE",
+        "image": "EvelynnE.png",
+        "maxrank": 5,
+        "name": "Whiplash",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "EvelynnR",
+        "image": "EvelynnR.png",
+        "maxrank": 3,
+        "name": "Last Caress",
+        "slot": "R"
+      }
+    ]
+  },
+  "29": {
+    "id": "Twitch",
+    "name": "Twitch",
+    "spells": [
+      {
+        "cooldown": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "id": "TwitchHideInShadows",
+        "image": "TwitchHideInShadows.png",
+        "maxrank": 5,
+        "name": "Ambush",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          13,
+          12,
+          11,
+          10,
+          9
+        ],
+        "id": "TwitchVenomCask",
+        "image": "TwitchVenomCask.png",
+        "maxrank": 5,
+        "name": "Venom Cask",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          11,
+          10,
+          9,
+          8
+        ],
+        "id": "TwitchExpunge",
+        "image": "TwitchExpunge.png",
+        "maxrank": 5,
+        "name": "Contaminate",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          90,
+          90,
+          90
+        ],
+        "id": "TwitchFullAutomatic",
+        "image": "TwitchFullAutomatic.png",
+        "maxrank": 3,
+        "name": "Spray and Pray",
+        "slot": "R"
+      }
+    ]
+  },
+  "3": {
+    "id": "Galio",
+    "name": "Galio",
+    "spells": [
+      {
+        "cooldown": [
+          11,
+          10,
+          9,
+          8,
+          7
+        ],
+        "id": "GalioQ",
+        "image": "GalioQ.png",
+        "maxrank": 5,
+        "name": "Winds of War",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          18,
+          17,
+          16,
+          15,
+          14
+        ],
+        "id": "GalioW",
+        "image": "GalioW.png",
+        "maxrank": 5,
+        "name": "Shield of Durand",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          11,
+          10,
+          9,
+          8,
+          7
+        ],
+        "id": "GalioE",
+        "image": "GalioE.png",
+        "maxrank": 5,
+        "name": "Justice Punch",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          180,
+          160,
+          140
+        ],
+        "id": "GalioR",
+        "image": "GalioR.png",
+        "maxrank": 3,
+        "name": "Hero's Entrance",
+        "slot": "R"
+      }
+    ]
+  },
+  "30": {
+    "id": "Karthus",
+    "name": "Karthus",
+    "spells": [
+      {
+        "cooldown": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "id": "KarthusLayWasteA1",
+        "image": "KarthusLayWasteA1.png",
+        "maxrank": 5,
+        "name": "Lay Waste",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "id": "KarthusWallOfPain",
+        "image": "KarthusWallOfPain.png",
+        "maxrank": 5,
+        "name": "Wall of Pain",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "id": "KarthusDefile",
+        "image": "KarthusDefile.png",
+        "maxrank": 5,
+        "name": "Defile",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          200,
+          180,
+          160
+        ],
+        "id": "KarthusFallenOne",
+        "image": "KarthusFallenOne.png",
+        "maxrank": 3,
+        "name": "Requiem",
+        "slot": "R"
+      }
+    ]
+  },
+  "31": {
+    "id": "Chogath",
+    "name": "Cho'Gath",
+    "spells": [
+      {
+        "cooldown": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "id": "Rupture",
+        "image": "Rupture.png",
+        "maxrank": 5,
+        "name": "Rupture",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          11,
+          10.5,
+          10,
+          9.5,
+          9
+        ],
+        "id": "FeralScream",
+        "image": "FeralScream.png",
+        "maxrank": 5,
+        "name": "Feral Scream",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          8,
+          7,
+          6,
+          5,
+          4
+        ],
+        "id": "VorpalSpikes",
+        "image": "VorpalSpikes.png",
+        "maxrank": 5,
+        "name": "Vorpal Spikes",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          80,
+          70,
+          60
+        ],
+        "id": "Feast",
+        "image": "Feast.png",
+        "maxrank": 3,
+        "name": "Feast",
+        "slot": "R"
+      }
+    ]
+  },
+  "32": {
+    "id": "Amumu",
+    "name": "Amumu",
+    "spells": [
+      {
+        "cooldown": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "id": "BandageToss",
+        "image": "BandageToss.png",
+        "maxrank": 5,
+        "name": "Bandage Toss",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "id": "AuraofDespair",
+        "image": "AuraofDespair.png",
+        "maxrank": 5,
+        "name": "Despair",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          9,
+          8,
+          7,
+          6,
+          5
+        ],
+        "id": "Tantrum",
+        "image": "Tantrum.png",
+        "maxrank": 5,
+        "name": "Tantrum",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          150,
+          125,
+          100
+        ],
+        "id": "CurseoftheSadMummy",
+        "image": "CurseoftheSadMummy.png",
+        "maxrank": 3,
+        "name": "Curse of the Sad Mummy",
+        "slot": "R"
+      }
+    ]
+  },
+  "33": {
+    "id": "Rammus",
+    "name": "Rammus",
+    "spells": [
+      {
+        "cooldown": [
+          12,
+          10.5,
+          9,
+          7.5,
+          6
+        ],
+        "id": "PowerBall",
+        "image": "PowerBall.png",
+        "maxrank": 5,
+        "name": "Powerball",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "id": "DefensiveBallCurl",
+        "image": "DefensiveBallCurl.png",
+        "maxrank": 5,
+        "name": "Defensive Ball Curl",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "id": "PuncturingTaunt",
+        "image": "PuncturingTaunt.png",
+        "maxrank": 5,
+        "name": "Frenzying Taunt",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          105,
+          90
+        ],
+        "id": "Tremors2",
+        "image": "Tremors2.png",
+        "maxrank": 3,
+        "name": "Soaring Slam",
+        "slot": "R"
+      }
+    ]
+  },
+  "34": {
+    "id": "Anivia",
+    "name": "Anivia",
+    "spells": [
+      {
+        "cooldown": [
+          11,
+          10,
+          9,
+          8,
+          7
+        ],
+        "id": "FlashFrost",
+        "image": "FlashFrost.png",
+        "maxrank": 5,
+        "name": "Flash Frost",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          17,
+          17,
+          17,
+          17,
+          17
+        ],
+        "id": "Crystallize",
+        "image": "Crystallize.png",
+        "maxrank": 5,
+        "name": "Crystallize",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "id": "Frostbite",
+        "image": "Frostbite.png",
+        "maxrank": 5,
+        "name": "Frostbite",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          4,
+          3,
+          2
+        ],
+        "id": "GlacialStorm",
+        "image": "GlacialStorm.png",
+        "maxrank": 3,
+        "name": "Glacial Storm",
+        "slot": "R"
+      }
+    ]
+  },
+  "35": {
+    "id": "Shaco",
+    "name": "Shaco",
+    "spells": [
+      {
+        "cooldown": [
+          13,
+          12.5,
+          12,
+          11.5,
+          11
+        ],
+        "id": "Deceive",
+        "image": "Deceive.png",
+        "maxrank": 5,
+        "name": "Deceive",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "id": "JackInTheBox",
+        "image": "JackInTheBox.png",
+        "maxrank": 5,
+        "name": "Jack In The Box",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "id": "TwoShivPoison",
+        "image": "TwoShivPoison.png",
+        "maxrank": 5,
+        "name": "Two-Shiv Poison",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          90,
+          80
+        ],
+        "id": "HallucinateFull",
+        "image": "HallucinateFull.png",
+        "maxrank": 3,
+        "name": "Hallucinate",
+        "slot": "R"
+      }
+    ]
+  },
+  "350": {
+    "id": "Yuumi",
+    "name": "Yuumi",
+    "spells": [
+      {
+        "cooldown": [
+          6.5,
+          6.5,
+          6.5,
+          6.5,
+          6.5,
+          6.5
+        ],
+        "id": "YuumiQ",
+        "image": "YuumiQ.png",
+        "maxrank": 6,
+        "name": "Prowling Projectile",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "id": "YuumiW",
+        "image": "YuumiW.png",
+        "maxrank": 5,
+        "name": "You and Me!",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "id": "YuumiE",
+        "image": "YuumiE.png",
+        "maxrank": 5,
+        "name": "Zoomies",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          110,
+          100
+        ],
+        "id": "YuumiR",
+        "image": "YuumiR.png",
+        "maxrank": 3,
+        "name": "Final Chapter",
+        "slot": "R"
+      }
+    ]
+  },
+  "36": {
+    "id": "DrMundo",
+    "name": "Dr. Mundo",
+    "spells": [
+      {
+        "cooldown": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "id": "DrMundoQ",
+        "image": "DrMundoQ.png",
+        "maxrank": 5,
+        "name": "Infected Bonesaw",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          17,
+          16.5,
+          16,
+          15.5,
+          15
+        ],
+        "id": "DrMundoW",
+        "image": "DrMundoW.png",
+        "maxrank": 5,
+        "name": "Heart Zapper",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          9,
+          8.25,
+          7.5,
+          6.75,
+          6
+        ],
+        "id": "DrMundoE",
+        "image": "DrMundoE.png",
+        "maxrank": 5,
+        "name": "Blunt Force Trauma",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          120,
+          120
+        ],
+        "id": "DrMundoR",
+        "image": "DrMundoR.png",
+        "maxrank": 3,
+        "name": "Maximum Dosage",
+        "slot": "R"
+      }
+    ]
+  },
+  "360": {
+    "id": "Samira",
+    "name": "Samira",
+    "spells": [
+      {
+        "cooldown": [
+          6,
+          5,
+          4,
+          3,
+          2
+        ],
+        "id": "SamiraQ",
+        "image": "SamiraQ.png",
+        "maxrank": 5,
+        "name": "Flair",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          30,
+          28,
+          26,
+          24,
+          22
+        ],
+        "id": "SamiraW",
+        "image": "SamiraW.png",
+        "maxrank": 5,
+        "name": "Blade Whirl",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          20,
+          18,
+          16,
+          14,
+          12
+        ],
+        "id": "SamiraE",
+        "image": "SamiraE.png",
+        "maxrank": 5,
+        "name": "Wild Rush",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          5,
+          5,
+          5
+        ],
+        "id": "SamiraR",
+        "image": "SamiraR.png",
+        "maxrank": 3,
+        "name": "Inferno Trigger",
+        "slot": "R"
+      }
+    ]
+  },
+  "37": {
+    "id": "Sona",
+    "name": "Sona",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "id": "SonaQ",
+        "image": "SonaQ.png",
+        "maxrank": 5,
+        "name": "Hymn of Valor",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "id": "SonaW",
+        "image": "SonaW.png",
+        "maxrank": 5,
+        "name": "Aria of Perseverance",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "id": "SonaE",
+        "image": "SonaE.png",
+        "maxrank": 5,
+        "name": "Song of Celerity",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          140,
+          120,
+          100
+        ],
+        "id": "SonaR",
+        "image": "SonaR.png",
+        "maxrank": 3,
+        "name": "Crescendo",
+        "slot": "R"
+      }
+    ]
+  },
+  "38": {
+    "id": "Kassadin",
+    "name": "Kassadin",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          8.5,
+          8,
+          7.5,
+          7
+        ],
+        "id": "NullLance",
+        "image": "NullLance.png",
+        "maxrank": 5,
+        "name": "Null Sphere",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "id": "NetherBlade",
+        "image": "NetherBlade.png",
+        "maxrank": 5,
+        "name": "Nether Blade",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          21,
+          20,
+          19,
+          18,
+          17
+        ],
+        "id": "ForcePulse",
+        "image": "ForcePulse.png",
+        "maxrank": 5,
+        "name": "Force Pulse",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          5,
+          3.5,
+          2
+        ],
+        "id": "RiftWalk",
+        "image": "RiftWalk.png",
+        "maxrank": 3,
+        "name": "Riftwalk",
+        "slot": "R"
+      }
+    ]
+  },
+  "39": {
+    "id": "Irelia",
+    "name": "Irelia",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "id": "IreliaQ",
+        "image": "IreliaQ.png",
+        "maxrank": 5,
+        "name": "Bladesurge",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          20,
+          18,
+          16,
+          14,
+          12
+        ],
+        "id": "IreliaW",
+        "image": "IreliaW.png",
+        "maxrank": 5,
+        "name": "Defiant Dance",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          14.5,
+          13,
+          11.5,
+          10
+        ],
+        "id": "IreliaE",
+        "image": "IreliaE.png",
+        "maxrank": 5,
+        "name": "Flawless Duet",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          125,
+          105,
+          85
+        ],
+        "id": "IreliaR",
+        "image": "IreliaR.png",
+        "maxrank": 3,
+        "name": "Vanguard's Edge",
+        "slot": "R"
+      }
+    ]
+  },
+  "4": {
+    "id": "TwistedFate",
+    "name": "Twisted Fate",
+    "spells": [
+      {
+        "cooldown": [
+          6,
+          5.75,
+          5.5,
+          5.25,
+          5
+        ],
+        "id": "WildCards",
+        "image": "WildCards.png",
+        "maxrank": 5,
+        "name": "Wild Cards",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "id": "PickACard",
+        "image": "PickACard.png",
+        "maxrank": 5,
+        "name": "Pick a Card",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "id": "CardmasterStack",
+        "image": "CardmasterStack.png",
+        "maxrank": 5,
+        "name": "Stacked Deck",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          170,
+          140,
+          110
+        ],
+        "id": "Destiny",
+        "image": "Destiny.png",
+        "maxrank": 3,
+        "name": "Destiny",
+        "slot": "R"
+      }
+    ]
+  },
+  "40": {
+    "id": "Janna",
+    "name": "Janna",
+    "spells": [
+      {
+        "cooldown": [
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "id": "HowlingGale",
+        "image": "HowlingGale.png",
+        "maxrank": 5,
+        "name": "Howling Gale",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          8,
+          7.5,
+          7,
+          6.5,
+          6
+        ],
+        "id": "SowTheWind",
+        "image": "SowTheWind.png",
+        "maxrank": 5,
+        "name": "Zephyr",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          15,
+          14,
+          13,
+          12
+        ],
+        "id": "EyeOfTheStorm",
+        "image": "EyeOfTheStorm.png",
+        "maxrank": 5,
+        "name": "Eye Of The Storm",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          130,
+          115,
+          100
+        ],
+        "id": "ReapTheWhirlwind",
+        "image": "ReapTheWhirlwind.png",
+        "maxrank": 3,
+        "name": "Monsoon",
+        "slot": "R"
+      }
+    ]
+  },
+  "41": {
+    "id": "Gangplank",
+    "name": "Gangplank",
+    "spells": [
+      {
+        "cooldown": [
+          4.5,
+          4.5,
+          4.5,
+          4.5,
+          4.5
+        ],
+        "id": "GangplankQWrapper",
+        "image": "GangplankQWrapper.png",
+        "maxrank": 5,
+        "name": "Parrrley",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          22,
+          20,
+          18,
+          16,
+          14
+        ],
+        "id": "GangplankW",
+        "image": "GangplankW.png",
+        "maxrank": 5,
+        "name": "Remove Scurvy",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "id": "GangplankE",
+        "image": "GangplankE.png",
+        "maxrank": 5,
+        "name": "Powder Keg",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          160,
+          140,
+          120
+        ],
+        "id": "GangplankR",
+        "image": "GangplankR.png",
+        "maxrank": 3,
+        "name": "Cannon Barrage",
+        "slot": "R"
+      }
+    ]
+  },
+  "412": {
+    "id": "Thresh",
+    "name": "Thresh",
+    "spells": [
+      {
+        "cooldown": [
+          19,
+          16.5,
+          14,
+          11.5,
+          9
+        ],
+        "id": "ThreshQ",
+        "image": "ThreshQ.png",
+        "maxrank": 5,
+        "name": "Death Sentence",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          21,
+          20,
+          19,
+          18,
+          17
+        ],
+        "id": "ThreshW",
+        "image": "ThreshW.png",
+        "maxrank": 5,
+        "name": "Dark Passage",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          13,
+          12.25,
+          11.5,
+          10.75,
+          10
+        ],
+        "id": "ThreshE",
+        "image": "ThreshE.png",
+        "maxrank": 5,
+        "name": "Flay",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "ThreshRPenta",
+        "image": "ThreshRPenta.png",
+        "maxrank": 3,
+        "name": "The Box",
+        "slot": "R"
+      }
+    ]
+  },
+  "42": {
+    "id": "Corki",
+    "name": "Corki",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          8.5,
+          8,
+          7.5,
+          7
+        ],
+        "id": "PhosphorusBomb",
+        "image": "PhosphorusBomb.png",
+        "maxrank": 5,
+        "name": "Phosphorus Bomb",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          20,
+          18,
+          16,
+          14,
+          12
+        ],
+        "id": "CarpetBomb",
+        "image": "CarpetBomb.png",
+        "maxrank": 5,
+        "name": "Valkyrie",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "id": "GGun",
+        "image": "GGun.png",
+        "maxrank": 5,
+        "name": "Gatling Gun",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          2,
+          2,
+          2
+        ],
+        "id": "MissileBarrage",
+        "image": "MissileBarrage.png",
+        "maxrank": 3,
+        "name": "Missile Barrage",
+        "slot": "R"
+      }
+    ]
+  },
+  "420": {
+    "id": "Illaoi",
+    "name": "Illaoi",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "id": "IllaoiQ",
+        "image": "IllaoiQ.png",
+        "maxrank": 5,
+        "name": "Tentacle Smash",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "id": "IllaoiW",
+        "image": "IllaoiW.png",
+        "maxrank": 5,
+        "name": "Harsh Lesson",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          15,
+          14,
+          13,
+          12
+        ],
+        "id": "IllaoiE",
+        "image": "IllaoiE.png",
+        "maxrank": 5,
+        "name": "Test of Spirit",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          95,
+          70
+        ],
+        "id": "IllaoiR",
+        "image": "IllaoiR.png",
+        "maxrank": 3,
+        "name": "Leap of Faith",
+        "slot": "R"
+      }
+    ]
+  },
+  "421": {
+    "id": "RekSai",
+    "name": "Rek'Sai",
+    "spells": [
+      {
+        "cooldown": [
+          4,
+          3.5,
+          3,
+          2.5,
+          2
+        ],
+        "id": "RekSaiQ",
+        "image": "RekSaiQ.png",
+        "maxrank": 5,
+        "name": "Queen's Wrath / Prey Seeker",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "id": "RekSaiW",
+        "image": "RekSaiW.png",
+        "maxrank": 5,
+        "name": "Burrow / Un-burrow",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "id": "RekSaiE",
+        "image": "RekSaiE.png",
+        "maxrank": 5,
+        "name": "Furious Bite / Tunnel",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "RekSaiR",
+        "image": "RekSaiR.png",
+        "maxrank": 3,
+        "name": "Void Rush",
+        "slot": "R"
+      }
+    ]
+  },
+  "427": {
+    "id": "Ivern",
+    "name": "Ivern",
+    "spells": [
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "IvernQ",
+        "image": "IvernQ.png",
+        "maxrank": 5,
+        "name": "Rootcaller",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "id": "IvernW",
+        "image": "IvernW.png",
+        "maxrank": 5,
+        "name": "Brushmaker",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          11,
+          10,
+          9,
+          8,
+          7
+        ],
+        "id": "IvernE",
+        "image": "IvernE.png",
+        "maxrank": 5,
+        "name": "Triggerseed",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          140,
+          130,
+          120
+        ],
+        "id": "IvernR",
+        "image": "IvernR.png",
+        "maxrank": 3,
+        "name": "Daisy!",
+        "slot": "R"
+      }
+    ]
+  },
+  "429": {
+    "id": "Kalista",
+    "name": "Kalista",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "id": "KalistaMysticShot",
+        "image": "KalistaMysticShot.png",
+        "maxrank": 5,
+        "name": "Pierce",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "id": "KalistaW",
+        "image": "KalistaW.png",
+        "maxrank": 5,
+        "name": "Sentinel",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "id": "KalistaExpungeWrapper",
+        "image": "KalistaExpungeWrapper.png",
+        "maxrank": 5,
+        "name": "Rend",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          160,
+          140,
+          120
+        ],
+        "id": "KalistaRx",
+        "image": "KalistaRx.png",
+        "maxrank": 3,
+        "name": "Fate's Call",
+        "slot": "R"
+      }
+    ]
+  },
+  "43": {
+    "id": "Karma",
+    "name": "Karma",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          8,
+          7,
+          6,
+          5
+        ],
+        "id": "KarmaQ",
+        "image": "KarmaQ.png",
+        "maxrank": 5,
+        "name": "Inner Flame",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "id": "KarmaSpiritBind",
+        "image": "KarmaSpiritBind.png",
+        "maxrank": 5,
+        "name": "Focused Resolve",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          10,
+          9.5,
+          9,
+          8.5,
+          8
+        ],
+        "id": "KarmaSolKimShield",
+        "image": "KarmaSolKimShield.png",
+        "maxrank": 5,
+        "name": "Inspire",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          40,
+          38,
+          36,
+          34
+        ],
+        "id": "KarmaMantra",
+        "image": "KarmaMantra.png",
+        "maxrank": 4,
+        "name": "Mantra",
+        "slot": "R"
+      }
+    ]
+  },
+  "432": {
+    "id": "Bard",
+    "name": "Bard",
+    "spells": [
+      {
+        "cooldown": [
+          11,
+          10,
+          9,
+          8,
+          7
+        ],
+        "id": "BardQ",
+        "image": "BardQ.png",
+        "maxrank": 5,
+        "name": "Cosmic Binding",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "id": "BardW",
+        "image": "BardW.png",
+        "maxrank": 5,
+        "name": "Caretaker's Shrine",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          22,
+          20.5,
+          19,
+          17.5,
+          16
+        ],
+        "id": "BardE",
+        "image": "BardE.png",
+        "maxrank": 5,
+        "name": "Magical Journey",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          110,
+          95,
+          80
+        ],
+        "id": "BardR",
+        "image": "BardR.png",
+        "maxrank": 3,
+        "name": "Tempered Fate",
+        "slot": "R"
+      }
+    ]
+  },
+  "44": {
+    "id": "Taric",
+    "name": "Taric",
+    "spells": [
+      {
+        "cooldown": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "id": "TaricQ",
+        "image": "TaricQ.png",
+        "maxrank": 5,
+        "name": "Starlight's Touch",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "id": "TaricW",
+        "image": "TaricW.png",
+        "maxrank": 5,
+        "name": "Bastion",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          15,
+          14,
+          13,
+          12
+        ],
+        "id": "TaricE",
+        "image": "TaricE.png",
+        "maxrank": 5,
+        "name": "Dazzle",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          180,
+          150,
+          120
+        ],
+        "id": "TaricR",
+        "image": "TaricR.png",
+        "maxrank": 3,
+        "name": "Cosmic Radiance",
+        "slot": "R"
+      }
+    ]
+  },
+  "45": {
+    "id": "Veigar",
+    "name": "Veigar",
+    "spells": [
+      {
+        "cooldown": [
+          6,
+          5.5,
+          5,
+          4.5,
+          4
+        ],
+        "id": "VeigarBalefulStrike",
+        "image": "VeigarBalefulStrike.png",
+        "maxrank": 5,
+        "name": "Baleful Strike",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "id": "VeigarDarkMatter",
+        "image": "VeigarDarkMatter.png",
+        "maxrank": 5,
+        "name": "Dark Matter",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          20,
+          18.5,
+          17,
+          15.5,
+          14
+        ],
+        "id": "VeigarEventHorizon",
+        "image": "VeigarEventHorizon.png",
+        "maxrank": 5,
+        "name": "Event Horizon",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          90,
+          60
+        ],
+        "id": "VeigarR",
+        "image": "VeigarR.png",
+        "maxrank": 3,
+        "name": "Primordial Burst",
+        "slot": "R"
+      }
+    ]
+  },
+  "48": {
+    "id": "Trundle",
+    "name": "Trundle",
+    "spells": [
+      {
+        "cooldown": [
+          3.5,
+          3.5,
+          3.5,
+          3.5,
+          3.5
+        ],
+        "id": "TrundleTrollSmash",
+        "image": "TrundleTrollSmash.png",
+        "maxrank": 5,
+        "name": "Chomp",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          18,
+          17,
+          16,
+          15,
+          14
+        ],
+        "id": "trundledesecrate",
+        "image": "trundledesecrate.png",
+        "maxrank": 5,
+        "name": "Frozen Domain",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          21,
+          19.5,
+          18,
+          16.5,
+          15
+        ],
+        "id": "TrundleCircle",
+        "image": "TrundleCircle.png",
+        "maxrank": 5,
+        "name": "Pillar of Ice",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "TrundlePain",
+        "image": "TrundlePain.png",
+        "maxrank": 3,
+        "name": "Subjugate",
+        "slot": "R"
+      }
+    ]
+  },
+  "497": {
+    "id": "Rakan",
+    "name": "Rakan",
+    "spells": [
+      {
+        "cooldown": [
+          11,
+          10,
+          9,
+          8,
+          7
+        ],
+        "id": "RakanQ",
+        "image": "RakanQ.png",
+        "maxrank": 5,
+        "name": "Gleaming Quill",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "RakanW",
+        "image": "RakanW.png",
+        "maxrank": 5,
+        "name": "Grand Entrance",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "id": "RakanE",
+        "image": "RakanE.png",
+        "maxrank": 5,
+        "name": "Battle Dance",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          130,
+          110,
+          90
+        ],
+        "id": "RakanR",
+        "image": "RakanR.png",
+        "maxrank": 3,
+        "name": "The Quickness",
+        "slot": "R"
+      }
+    ]
+  },
+  "498": {
+    "id": "Xayah",
+    "name": "Xayah",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9.5,
+          9,
+          8.5,
+          8
+        ],
+        "id": "XayahQ",
+        "image": "XayahQ.png",
+        "maxrank": 5,
+        "name": "Double Daggers",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          18,
+          17,
+          16,
+          15,
+          14
+        ],
+        "id": "XayahW",
+        "image": "XayahW.png",
+        "maxrank": 5,
+        "name": "Deadly Plumage",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          11,
+          10,
+          9,
+          8
+        ],
+        "id": "XayahE",
+        "image": "XayahE.png",
+        "maxrank": 5,
+        "name": "Bladecaller",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          140,
+          120,
+          100
+        ],
+        "id": "XayahR",
+        "image": "XayahR.png",
+        "maxrank": 3,
+        "name": "Featherstorm",
+        "slot": "R"
+      }
+    ]
+  },
+  "5": {
+    "id": "XinZhao",
+    "name": "Xin Zhao",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          6.5,
+          6,
+          5.5,
+          5
+        ],
+        "id": "XinZhaoQ",
+        "image": "XinZhaoQ.png",
+        "maxrank": 5,
+        "name": "Three Talon Strike",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          12,
+          11,
+          10,
+          9,
+          8
+        ],
+        "id": "XinZhaoW",
+        "image": "XinZhaoW.png",
+        "maxrank": 5,
+        "name": "Wind Becomes Lightning",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        "id": "XinZhaoE",
+        "image": "XinZhaoE.png",
+        "maxrank": 5,
+        "name": "Audacious Charge",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          110,
+          100
+        ],
+        "id": "XinZhaoR",
+        "image": "XinZhaoR.png",
+        "maxrank": 3,
+        "name": "Crescent Guard",
+        "slot": "R"
+      }
+    ]
+  },
+  "50": {
+    "id": "Swain",
+    "name": "Swain",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          6,
+          5,
+          4,
+          3
+        ],
+        "id": "SwainQ",
+        "image": "SwainQ.png",
+        "maxrank": 5,
+        "name": "Death's Hand",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          20,
+          19,
+          18,
+          17,
+          16
+        ],
+        "id": "SwainW",
+        "image": "SwainW.png",
+        "maxrank": 5,
+        "name": "Vision of Empire",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          11.5,
+          11,
+          10.5,
+          10
+        ],
+        "id": "SwainE",
+        "image": "SwainE.png",
+        "maxrank": 5,
+        "name": "Nevermove",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          120,
+          120
+        ],
+        "id": "SwainR",
+        "image": "SwainR.png",
+        "maxrank": 3,
+        "name": "Demonic Ascension",
+        "slot": "R"
+      }
+    ]
+  },
+  "51": {
+    "id": "Caitlyn",
+    "name": "Caitlyn",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "id": "CaitlynQ",
+        "image": "CaitlynQ.png",
+        "maxrank": 5,
+        "name": "Piltover Peacemaker",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "id": "CaitlynW",
+        "image": "CaitlynW.png",
+        "maxrank": 5,
+        "name": "Yordle Snap Trap",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          14,
+          12,
+          10,
+          8
+        ],
+        "id": "CaitlynE",
+        "image": "CaitlynE.png",
+        "maxrank": 5,
+        "name": "90 Caliber Net",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          90,
+          90,
+          90
+        ],
+        "id": "CaitlynR",
+        "image": "CaitlynR.png",
+        "maxrank": 3,
+        "name": "Ace in the Hole",
+        "slot": "R"
+      }
+    ]
+  },
+  "516": {
+    "id": "Ornn",
+    "name": "Ornn",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          8.5,
+          8,
+          7.5,
+          7
+        ],
+        "id": "OrnnQ",
+        "image": "OrnnQ.png",
+        "maxrank": 5,
+        "name": "Volcanic Rupture",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          12,
+          11.5,
+          11,
+          10.5,
+          10
+        ],
+        "id": "OrnnW",
+        "image": "OrnnW.png",
+        "maxrank": 5,
+        "name": "Bellows Breath",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          14,
+          13.5,
+          13,
+          12.5,
+          12
+        ],
+        "id": "OrnnE",
+        "image": "OrnnE.png",
+        "maxrank": 5,
+        "name": "Searing Charge",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          140,
+          120,
+          100
+        ],
+        "id": "OrnnR",
+        "image": "OrnnR.png",
+        "maxrank": 3,
+        "name": "Call of the Forge God",
+        "slot": "R"
+      }
+    ]
+  },
+  "517": {
+    "id": "Sylas",
+    "name": "Sylas",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "id": "SylasQ",
+        "image": "SylasQ.png",
+        "maxrank": 5,
+        "name": "Chain Lash",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          12,
+          10.5,
+          9,
+          7.5,
+          6
+        ],
+        "id": "SylasW",
+        "image": "SylasW.png",
+        "maxrank": 5,
+        "name": "Kingslayer",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          13,
+          12,
+          11,
+          10,
+          9
+        ],
+        "id": "SylasE",
+        "image": "SylasE.png",
+        "maxrank": 5,
+        "name": "Abscond / Abduct",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          80,
+          55,
+          30
+        ],
+        "id": "SylasR",
+        "image": "SylasR.png",
+        "maxrank": 3,
+        "name": "Hijack",
+        "slot": "R"
+      }
+    ]
+  },
+  "518": {
+    "id": "Neeko",
+    "name": "Neeko",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          8.5,
+          8,
+          7.5,
+          7
+        ],
+        "id": "NeekoQ",
+        "image": "NeekoQ.png",
+        "maxrank": 5,
+        "name": "Blooming Burst",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          16,
+          15,
+          14,
+          13,
+          12
+        ],
+        "id": "NeekoW",
+        "image": "NeekoW.png",
+        "maxrank": 5,
+        "name": "Shapesplitter",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          11.5,
+          11,
+          10.5,
+          10
+        ],
+        "id": "NeekoE",
+        "image": "NeekoE.png",
+        "maxrank": 5,
+        "name": "Tangle-Barbs",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          105,
+          90
+        ],
+        "id": "NeekoR",
+        "image": "NeekoR.png",
+        "maxrank": 3,
+        "name": "Pop Blossom",
+        "slot": "R"
+      }
+    ]
+  },
+  "523": {
+    "id": "Aphelios",
+    "name": "Aphelios",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "id": "ApheliosQ_ClientTooltipWrapper",
+        "image": "ApheliosQ_ClientTooltipWrapper.png",
+        "maxrank": 6,
+        "name": "Weapon Abilites",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8
+        ],
+        "id": "ApheliosW",
+        "image": "ApheliosW.png",
+        "maxrank": 6,
+        "name": "Phase",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "id": "ApheliosE_ClientTooltipWrapper",
+        "image": "ApheliosE_ClientTooltipWrapper.png",
+        "maxrank": 6,
+        "name": "Weapon Queue System",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          110,
+          100
+        ],
+        "id": "ApheliosR",
+        "image": "ApheliosR.png",
+        "maxrank": 3,
+        "name": "Moonlight Vigil",
+        "slot": "R"
+      }
+    ]
+  },
+  "526": {
+    "id": "Rell",
+    "name": "Rell",
+    "spells": [
+      {
+        "cooldown": [
+          11,
+          10.5,
+          10,
+          9.5,
+          9
+        ],
+        "id": "RellQ",
+        "image": "RellQ.png",
+        "maxrank": 5,
+        "name": "Shattering Strike",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "id": "RellW_Dismount",
+        "image": "RellW_Dismount.png",
+        "maxrank": 5,
+        "name": "Ferromancy: Crash Down",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "RellE",
+        "image": "RellE.png",
+        "maxrank": 5,
+        "name": "Full Tilt",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "RellR",
+        "image": "RellR.png",
+        "maxrank": 3,
+        "name": "Magnet Storm",
+        "slot": "R"
+      }
+    ]
+  },
+  "53": {
+    "id": "Blitzcrank",
+    "name": "Blitzcrank",
+    "spells": [
+      {
+        "cooldown": [
+          20,
+          19,
+          18,
+          17,
+          16
+        ],
+        "id": "RocketGrab",
+        "image": "RocketGrab.png",
+        "maxrank": 5,
+        "name": "Rocket Grab",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "id": "Overdrive",
+        "image": "Overdrive.png",
+        "maxrank": 5,
+        "name": "Overdrive",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          7,
+          6.5,
+          6,
+          5.5,
+          5
+        ],
+        "id": "PowerFist",
+        "image": "PowerFist.png",
+        "maxrank": 5,
+        "name": "Power Fist",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          60,
+          40,
+          20
+        ],
+        "id": "StaticField",
+        "image": "StaticField.png",
+        "maxrank": 3,
+        "name": "Static Field",
+        "slot": "R"
+      }
+    ]
+  },
+  "54": {
+    "id": "Malphite",
+    "name": "Malphite",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "id": "SeismicShard",
+        "image": "SeismicShard.png",
+        "maxrank": 5,
+        "name": "Seismic Shard",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          10,
+          9.5,
+          9,
+          8.5,
+          8
+        ],
+        "id": "Obduracy",
+        "image": "Obduracy.png",
+        "maxrank": 5,
+        "name": "Thunderclap",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "id": "Landslide",
+        "image": "Landslide.png",
+        "maxrank": 5,
+        "name": "Ground Slam",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          130,
+          115,
+          100
+        ],
+        "id": "UFSlash",
+        "image": "UFSlash.png",
+        "maxrank": 3,
+        "name": "Unstoppable Force",
+        "slot": "R"
+      }
+    ]
+  },
+  "55": {
+    "id": "Katarina",
+    "name": "Katarina",
+    "spells": [
+      {
+        "cooldown": [
+          11,
+          10,
+          9,
+          8,
+          7
+        ],
+        "id": "KatarinaQ",
+        "image": "KatarinaQ.png",
+        "maxrank": 5,
+        "name": "Bouncing Blade",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          15,
+          14,
+          13,
+          12,
+          11
+        ],
+        "id": "KatarinaW",
+        "image": "KatarinaW.png",
+        "maxrank": 5,
+        "name": "Preparation",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          11,
+          10,
+          9,
+          8
+        ],
+        "id": "KatarinaEWrapper",
+        "image": "KatarinaEWrapper.png",
+        "maxrank": 5,
+        "name": "Shunpo",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          75,
+          60,
+          45
+        ],
+        "id": "KatarinaR",
+        "image": "KatarinaR.png",
+        "maxrank": 3,
+        "name": "Death Lotus",
+        "slot": "R"
+      }
+    ]
+  },
+  "555": {
+    "id": "Pyke",
+    "name": "Pyke",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9.5,
+          9,
+          8.5,
+          8
+        ],
+        "id": "PykeQ",
+        "image": "PykeQ.png",
+        "maxrank": 5,
+        "name": "Bone Skewer",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "PykeW",
+        "image": "PykeW.png",
+        "maxrank": 5,
+        "name": "Ghostwater Dive",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          15,
+          14,
+          13,
+          12,
+          11
+        ],
+        "id": "PykeE",
+        "image": "PykeE.png",
+        "maxrank": 5,
+        "name": "Phantom Undertow",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          85,
+          70
+        ],
+        "id": "PykeR",
+        "image": "PykeR.png",
+        "maxrank": 3,
+        "name": "Death From Below",
+        "slot": "R"
+      }
+    ]
+  },
+  "56": {
+    "id": "Nocturne",
+    "name": "Nocturne",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "id": "NocturneDuskbringer",
+        "image": "NocturneDuskbringer.png",
+        "maxrank": 5,
+        "name": "Duskbringer",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          20,
+          18,
+          16,
+          14,
+          12
+        ],
+        "id": "NocturneShroudofDarkness",
+        "image": "NocturneShroudofDarkness.png",
+        "maxrank": 5,
+        "name": "Shroud of Darkness",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          15,
+          14,
+          13,
+          12,
+          11
+        ],
+        "id": "NocturneUnspeakableHorror",
+        "image": "NocturneUnspeakableHorror.png",
+        "maxrank": 5,
+        "name": "Unspeakable Horror",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          160,
+          130,
+          100
+        ],
+        "id": "NocturneParanoia",
+        "image": "NocturneParanoia.png",
+        "maxrank": 3,
+        "name": "Paranoia",
+        "slot": "R"
+      }
+    ]
+  },
+  "57": {
+    "id": "Maokai",
+    "name": "Maokai",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          6.5,
+          6,
+          5.5,
+          5
+        ],
+        "id": "MaokaiQ",
+        "image": "MaokaiQ.png",
+        "maxrank": 5,
+        "name": "Bramble Smash",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "MaokaiW",
+        "image": "MaokaiW.png",
+        "maxrank": 5,
+        "name": "Twisted Advance",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          18,
+          17,
+          16,
+          15,
+          14
+        ],
+        "id": "MaokaiE",
+        "image": "MaokaiE.png",
+        "maxrank": 5,
+        "name": "Sapling Toss",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          130,
+          110,
+          90
+        ],
+        "id": "MaokaiR",
+        "image": "MaokaiR.png",
+        "maxrank": 3,
+        "name": "Nature's Grasp",
+        "slot": "R"
+      }
+    ]
+  },
+  "58": {
+    "id": "Renekton",
+    "name": "Renekton",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "id": "RenektonCleave",
+        "image": "RenektonCleave.png",
+        "maxrank": 5,
+        "name": "Cull the Meek",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          16,
+          14,
+          12,
+          10,
+          8
+        ],
+        "id": "RenektonPreExecute",
+        "image": "RenektonPreExecute.png",
+        "maxrank": 5,
+        "name": "Ruthless Predator",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          14.5,
+          13,
+          11.5,
+          10
+        ],
+        "id": "RenektonSliceAndDice",
+        "image": "RenektonSliceAndDice.png",
+        "maxrank": 5,
+        "name": "Slice and Dice",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "RenektonReignOfTheTyrant",
+        "image": "RenektonReignOfTheTyrant.png",
+        "maxrank": 3,
+        "name": "Dominus",
+        "slot": "R"
+      }
+    ]
+  },
+  "59": {
+    "id": "JarvanIV",
+    "name": "Jarvan IV",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "id": "JarvanIVDragonStrike",
+        "image": "JarvanIVDragonStrike.png",
+        "maxrank": 5,
+        "name": "Dragon Strike",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "id": "JarvanIVGoldenAegis",
+        "image": "JarvanIVGoldenAegis.png",
+        "maxrank": 5,
+        "name": "Golden Aegis",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          11.5,
+          11,
+          10.5,
+          10
+        ],
+        "id": "JarvanIVDemacianStandard",
+        "image": "JarvanIVDemacianStandard.png",
+        "maxrank": 5,
+        "name": "Demacian Standard",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          105,
+          90
+        ],
+        "id": "JarvanIVCataclysm",
+        "image": "JarvanIVCataclysm.png",
+        "maxrank": 3,
+        "name": "Cataclysm",
+        "slot": "R"
+      }
+    ]
+  },
+  "6": {
+    "id": "Urgot",
+    "name": "Urgot",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9.5,
+          9,
+          8.5,
+          8
+        ],
+        "id": "UrgotQ",
+        "image": "UrgotQ.png",
+        "maxrank": 5,
+        "name": "Corrosive Charge",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          12,
+          9,
+          6,
+          3,
+          0
+        ],
+        "id": "UrgotW",
+        "image": "UrgotW.png",
+        "maxrank": 5,
+        "name": "Purge",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          15.5,
+          15,
+          14.5,
+          14
+        ],
+        "id": "UrgotE",
+        "image": "UrgotE.png",
+        "maxrank": 5,
+        "name": "Disdain",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          85,
+          70
+        ],
+        "id": "UrgotR",
+        "image": "UrgotR.png",
+        "maxrank": 3,
+        "name": "Fear Beyond Death",
+        "slot": "R"
+      }
+    ]
+  },
+  "60": {
+    "id": "Elise",
+    "name": "Elise",
+    "spells": [
+      {
+        "cooldown": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "id": "EliseHumanQ",
+        "image": "EliseHumanQ.png",
+        "maxrank": 5,
+        "name": "Neurotoxin / Venomous Bite",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "id": "EliseHumanW",
+        "image": "EliseHumanW.png",
+        "maxrank": 5,
+        "name": "Volatile Spiderling / Skittering Frenzy",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          11.5,
+          11,
+          10.5,
+          10
+        ],
+        "id": "EliseHumanE",
+        "image": "EliseHumanE.png",
+        "maxrank": 5,
+        "name": "Cocoon / Rappel",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "id": "EliseR",
+        "image": "EliseR.png",
+        "maxrank": 4,
+        "name": "Spider Form",
+        "slot": "R"
+      }
+    ]
+  },
+  "61": {
+    "id": "Orianna",
+    "name": "Orianna",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          6,
+          5,
+          4,
+          3
+        ],
+        "id": "OrianaIzunaCommand",
+        "image": "OrianaIzunaCommand.png",
+        "maxrank": 5,
+        "name": "Command: Attack",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "id": "OrianaDissonanceCommand",
+        "image": "OrianaDissonanceCommand.png",
+        "maxrank": 5,
+        "name": "Command: Dissonance",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "id": "OrianaRedactCommand",
+        "image": "OrianaRedactCommand.png",
+        "maxrank": 5,
+        "name": "Command: Protect",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          110,
+          95,
+          80
+        ],
+        "id": "OrianaDetonateCommand",
+        "image": "OrianaDetonateCommand.png",
+        "maxrank": 3,
+        "name": "Command: Shockwave",
+        "slot": "R"
+      }
+    ]
+  },
+  "62": {
+    "id": "MonkeyKing",
+    "name": "Wukong",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          7.5,
+          7,
+          6.5,
+          6
+        ],
+        "id": "MonkeyKingDoubleAttack",
+        "image": "MonkeyKingDoubleAttack.png",
+        "maxrank": 5,
+        "name": "Crushing Blow",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          22,
+          21,
+          20,
+          19,
+          18
+        ],
+        "id": "MonkeyKingDecoy",
+        "image": "MonkeyKingDecoy.png",
+        "maxrank": 5,
+        "name": "Warrior Trickster",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          10,
+          9.25,
+          8.5,
+          7.75,
+          7
+        ],
+        "id": "MonkeyKingNimbus",
+        "image": "MonkeyKingNimbus.png",
+        "maxrank": 5,
+        "name": "Nimbus Strike",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          130,
+          110,
+          90
+        ],
+        "id": "MonkeyKingSpinToWin",
+        "image": "MonkeyKingSpinToWin.png",
+        "maxrank": 3,
+        "name": "Cyclone",
+        "slot": "R"
+      }
+    ]
+  },
+  "63": {
+    "id": "Brand",
+    "name": "Brand",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          7.5,
+          7,
+          6.5,
+          6
+        ],
+        "id": "BrandQ",
+        "image": "BrandQ.png",
+        "maxrank": 5,
+        "name": "Sear",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          10,
+          9.5,
+          9,
+          8.5,
+          8
+        ],
+        "id": "BrandW",
+        "image": "BrandW.png",
+        "maxrank": 5,
+        "name": "Pillar of Flame",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          13,
+          12,
+          11,
+          10,
+          9
+        ],
+        "id": "BrandE",
+        "image": "BrandE.png",
+        "maxrank": 5,
+        "name": "Conflagration",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          90,
+          80
+        ],
+        "id": "BrandR",
+        "image": "BrandR.png",
+        "maxrank": 3,
+        "name": "Pyroclasm",
+        "slot": "R"
+      }
+    ]
+  },
+  "64": {
+    "id": "LeeSin",
+    "name": "Lee Sin",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "id": "LeeSinQOne",
+        "image": "LeeSinQOne.png",
+        "maxrank": 5,
+        "name": "Sonic Wave / Resonating Strike",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "id": "LeeSinWOne",
+        "image": "LeeSinWOne.png",
+        "maxrank": 5,
+        "name": "Safeguard / Iron Will",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "id": "LeeSinEOne",
+        "image": "LeeSinEOne.png",
+        "maxrank": 5,
+        "name": "Tempest / Cripple",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          110,
+          85,
+          60
+        ],
+        "id": "LeeSinR",
+        "image": "LeeSinR.png",
+        "maxrank": 3,
+        "name": "Dragon's Rage",
+        "slot": "R"
+      }
+    ]
+  },
+  "67": {
+    "id": "Vayne",
+    "name": "Vayne",
+    "spells": [
+      {
+        "cooldown": [
+          6,
+          5,
+          4,
+          3,
+          2
+        ],
+        "id": "VayneTumble",
+        "image": "VayneTumble.png",
+        "maxrank": 5,
+        "name": "Tumble",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "id": "VayneSilveredBolts",
+        "image": "VayneSilveredBolts.png",
+        "maxrank": 5,
+        "name": "Silver Bolts",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          20,
+          18,
+          16,
+          14,
+          12
+        ],
+        "id": "VayneCondemn",
+        "image": "VayneCondemn.png",
+        "maxrank": 5,
+        "name": "Condemn",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          85,
+          70
+        ],
+        "id": "VayneInquisition",
+        "image": "VayneInquisition.png",
+        "maxrank": 3,
+        "name": "Final Hour",
+        "slot": "R"
+      }
+    ]
+  },
+  "68": {
+    "id": "Rumble",
+    "name": "Rumble",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "id": "RumbleFlameThrower",
+        "image": "RumbleFlameThrower.png",
+        "maxrank": 5,
+        "name": "Flamespitter",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "id": "RumbleShield",
+        "image": "RumbleShield.png",
+        "maxrank": 5,
+        "name": "Scrap Shield",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "id": "RumbleGrenade",
+        "image": "RumbleGrenade.png",
+        "maxrank": 5,
+        "name": "Electro Harpoon",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          130,
+          105,
+          80
+        ],
+        "id": "RumbleCarpetBomb",
+        "image": "RumbleCarpetBomb.png",
+        "maxrank": 3,
+        "name": "The Equalizer",
+        "slot": "R"
+      }
+    ]
+  },
+  "69": {
+    "id": "Cassiopeia",
+    "name": "Cassiopeia",
+    "spells": [
+      {
+        "cooldown": [
+          3.5,
+          3.5,
+          3.5,
+          3.5,
+          3.5
+        ],
+        "id": "CassiopeiaQ",
+        "image": "CassiopeiaQ.png",
+        "maxrank": 5,
+        "name": "Noxious Blast",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          24,
+          22,
+          20,
+          18,
+          16
+        ],
+        "id": "CassiopeiaW",
+        "image": "CassiopeiaW.png",
+        "maxrank": 5,
+        "name": "Miasma",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75
+        ],
+        "id": "CassiopeiaE",
+        "image": "CassiopeiaE.png",
+        "maxrank": 5,
+        "name": "Twin Fang",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "CassiopeiaR",
+        "image": "CassiopeiaR.png",
+        "maxrank": 3,
+        "name": "Petrifying Gaze",
+        "slot": "R"
+      }
+    ]
+  },
+  "7": {
+    "id": "Leblanc",
+    "name": "LeBlanc",
+    "spells": [
+      {
+        "cooldown": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "id": "LeblancQ",
+        "image": "LeblancQ.png",
+        "maxrank": 5,
+        "name": "Sigil of Malice",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          15,
+          13.75,
+          12.5,
+          11.25,
+          10
+        ],
+        "id": "LeblancW",
+        "image": "LeblancW.png",
+        "maxrank": 5,
+        "name": "Distortion",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          14,
+          13.25,
+          12.5,
+          11.75,
+          11
+        ],
+        "id": "LeblancE",
+        "image": "LeblancE.png",
+        "maxrank": 5,
+        "name": "Ethereal Chains",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          45,
+          35,
+          25
+        ],
+        "id": "LeblancR",
+        "image": "LeblancR.png",
+        "maxrank": 3,
+        "name": "Mimic",
+        "slot": "R"
+      }
+    ]
+  },
+  "711": {
+    "id": "Vex",
+    "name": "Vex",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          7,
+          6,
+          5,
+          4
+        ],
+        "id": "VexQ",
+        "image": "VexQ.png",
+        "maxrank": 5,
+        "name": "Mistral Bolt",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          16,
+          15,
+          14,
+          13,
+          12
+        ],
+        "id": "VexW",
+        "image": "VexW.png",
+        "maxrank": 5,
+        "name": "Personal Space",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "id": "VexE",
+        "image": "VexE.png",
+        "maxrank": 5,
+        "name": "Looming Darkness",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          140,
+          120,
+          100
+        ],
+        "id": "VexR",
+        "image": "VexR.png",
+        "maxrank": 3,
+        "name": "Shadow Surge",
+        "slot": "R"
+      }
+    ]
+  },
+  "72": {
+    "id": "Skarner",
+    "name": "Skarner",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          6.75,
+          5.5,
+          4.25,
+          3
+        ],
+        "id": "SkarnerQ",
+        "image": "SkarnerQ.png",
+        "maxrank": 5,
+        "name": "Shattered Earth / Upheaval",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "id": "SkarnerW",
+        "image": "SkarnerW.png",
+        "maxrank": 5,
+        "name": "Seismic Bastion",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          22,
+          21,
+          20,
+          19,
+          18
+        ],
+        "id": "SkarnerE",
+        "image": "SkarnerE.png",
+        "maxrank": 5,
+        "name": "Ixtal's Impact",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          105,
+          90
+        ],
+        "id": "SkarnerR",
+        "image": "SkarnerR.png",
+        "maxrank": 3,
+        "name": "Impale",
+        "slot": "R"
+      }
+    ]
+  },
+  "74": {
+    "id": "Heimerdinger",
+    "name": "Heimerdinger",
+    "spells": [
+      {
+        "cooldown": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "id": "HeimerdingerQ",
+        "image": "HeimerdingerQ.png",
+        "maxrank": 5,
+        "name": "H-28 G Evolution Turret",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          11,
+          10,
+          9,
+          8,
+          7
+        ],
+        "id": "HeimerdingerW",
+        "image": "HeimerdingerW.png",
+        "maxrank": 5,
+        "name": "Hextech Micro-Rockets",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        "id": "HeimerdingerE",
+        "image": "HeimerdingerE.png",
+        "maxrank": 5,
+        "name": "CH-2 Electron Storm Grenade",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          85,
+          70
+        ],
+        "id": "HeimerdingerR",
+        "image": "HeimerdingerR.png",
+        "maxrank": 3,
+        "name": "UPGRADE!!!",
+        "slot": "R"
+      }
+    ]
+  },
+  "75": {
+    "id": "Nasus",
+    "name": "Nasus",
+    "spells": [
+      {
+        "cooldown": [
+          7.5,
+          6.5,
+          5.5,
+          4.5,
+          3.5
+        ],
+        "id": "NasusQ",
+        "image": "NasusQ.png",
+        "maxrank": 5,
+        "name": "Siphoning Strike",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          15,
+          14,
+          13,
+          12,
+          11
+        ],
+        "id": "NasusW",
+        "image": "NasusW.png",
+        "maxrank": 5,
+        "name": "Wither",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "id": "NasusE",
+        "image": "NasusE.png",
+        "maxrank": 5,
+        "name": "Spirit Fire",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "NasusR",
+        "image": "NasusR.png",
+        "maxrank": 3,
+        "name": "Fury of the Sands",
+        "slot": "R"
+      }
+    ]
+  },
+  "76": {
+    "id": "Nidalee",
+    "name": "Nidalee",
+    "spells": [
+      {
+        "cooldown": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "id": "JavelinToss",
+        "image": "JavelinToss.png",
+        "maxrank": 5,
+        "name": "Javelin Toss / Takedown",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          13,
+          12,
+          11,
+          10,
+          9
+        ],
+        "id": "Bushwhack",
+        "image": "Bushwhack.png",
+        "maxrank": 5,
+        "name": "Bushwhack / Pounce",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "id": "PrimalSurge",
+        "image": "PrimalSurge.png",
+        "maxrank": 5,
+        "name": "Primal Surge / Swipe",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "id": "AspectOfTheCougar",
+        "image": "AspectOfTheCougar.png",
+        "maxrank": 4,
+        "name": "Aspect Of The Cougar",
+        "slot": "R"
+      }
+    ]
+  },
+  "77": {
+    "id": "Udyr",
+    "name": "Udyr",
+    "spells": [
+      {
+        "cooldown": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "id": "UdyrQ",
+        "image": "UdyrQ.png",
+        "maxrank": 6,
+        "name": "Wilding Claw",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "id": "UdyrW",
+        "image": "UdyrW.png",
+        "maxrank": 6,
+        "name": "Iron Mantle",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "id": "UdyrE",
+        "image": "UdyrE.png",
+        "maxrank": 6,
+        "name": "Blazing Stampede",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "id": "UdyrR",
+        "image": "UdyrR.png",
+        "maxrank": 6,
+        "name": "Wingborne Storm",
+        "slot": "R"
+      }
+    ]
+  },
+  "777": {
+    "id": "Yone",
+    "name": "Yone",
+    "spells": [
+      {
+        "cooldown": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "id": "YoneQ",
+        "image": "YoneQ.png",
+        "maxrank": 5,
+        "name": "Mortal Steel",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "id": "YoneW",
+        "image": "YoneW.png",
+        "maxrank": 5,
+        "name": "Spirit Cleave",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          22,
+          19,
+          16,
+          13,
+          10
+        ],
+        "id": "YoneE",
+        "image": "YoneE.png",
+        "maxrank": 5,
+        "name": "Soul Unbound",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "YoneR",
+        "image": "YoneR.png",
+        "maxrank": 3,
+        "name": "Fate Sealed",
+        "slot": "R"
+      }
+    ]
+  },
+  "78": {
+    "id": "Poppy",
+    "name": "Poppy",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          7,
+          6,
+          5,
+          4
+        ],
+        "id": "PoppyQ",
+        "image": "PoppyQ.png",
+        "maxrank": 5,
+        "name": "Hammer Shock",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          20,
+          18,
+          16,
+          14,
+          12
+        ],
+        "id": "PoppyW",
+        "image": "PoppyW.png",
+        "maxrank": 5,
+        "name": "Steadfast Presence",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "PoppyE",
+        "image": "PoppyE.png",
+        "maxrank": 5,
+        "name": "Heroic Charge",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          140,
+          120,
+          100
+        ],
+        "id": "PoppyR",
+        "image": "PoppyR.png",
+        "maxrank": 3,
+        "name": "Keeper's Verdict",
+        "slot": "R"
+      }
+    ]
+  },
+  "79": {
+    "id": "Gragas",
+    "name": "Gragas",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "id": "GragasQ",
+        "image": "GragasQ.png",
+        "maxrank": 5,
+        "name": "Barrel Roll",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "id": "GragasW",
+        "image": "GragasW.png",
+        "maxrank": 5,
+        "name": "Drunken Rage",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          14,
+          13.5,
+          13,
+          12.5,
+          12
+        ],
+        "id": "GragasE",
+        "image": "GragasE.png",
+        "maxrank": 5,
+        "name": "Body Slam",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          85,
+          70
+        ],
+        "id": "GragasR",
+        "image": "GragasR.png",
+        "maxrank": 3,
+        "name": "Explosive Cask",
+        "slot": "R"
+      }
+    ]
+  },
+  "799": {
+    "id": "Ambessa",
+    "name": "Ambessa",
+    "spells": [
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "AmbessaQ",
+        "image": "AmbessaQ.png",
+        "maxrank": 5,
+        "name": "Cunning Sweep / Sundering Slam",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          18,
+          17,
+          16,
+          15,
+          14
+        ],
+        "id": "AmbessaW",
+        "image": "AmbessaW.png",
+        "maxrank": 5,
+        "name": "Repudiation",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          13,
+          12,
+          11,
+          10,
+          9
+        ],
+        "id": "AmbessaE",
+        "image": "AmbessaE.png",
+        "maxrank": 5,
+        "name": "Lacerate",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          130,
+          115,
+          100
+        ],
+        "id": "AmbessaR",
+        "image": "AmbessaR.png",
+        "maxrank": 3,
+        "name": "Public Execution",
+        "slot": "R"
+      }
+    ]
+  },
+  "8": {
+    "id": "Vladimir",
+    "name": "Vladimir",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          7.9,
+          6.8,
+          5.7,
+          4.6
+        ],
+        "id": "VladimirQ",
+        "image": "VladimirQ.png",
+        "maxrank": 5,
+        "name": "Transfusion",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          28,
+          25,
+          22,
+          19,
+          16
+        ],
+        "id": "VladimirSanguinePool",
+        "image": "VladimirSanguinePool.png",
+        "maxrank": 5,
+        "name": "Sanguine Pool",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          13,
+          11,
+          9,
+          7,
+          5
+        ],
+        "id": "VladimirE",
+        "image": "VladimirE.png",
+        "maxrank": 5,
+        "name": "Tides of Blood",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          120,
+          120
+        ],
+        "id": "VladimirHemoplague",
+        "image": "VladimirHemoplague.png",
+        "maxrank": 3,
+        "name": "Hemoplague",
+        "slot": "R"
+      }
+    ]
+  },
+  "80": {
+    "id": "Pantheon",
+    "name": "Pantheon",
+    "spells": [
+      {
+        "cooldown": [
+          11,
+          10.25,
+          9.5,
+          8.75,
+          8
+        ],
+        "id": "PantheonQ",
+        "image": "PantheonQ.png",
+        "maxrank": 5,
+        "name": "Comet Spear",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          13,
+          12,
+          11,
+          10,
+          9
+        ],
+        "id": "PantheonW",
+        "image": "PantheonW.png",
+        "maxrank": 5,
+        "name": "Shield Vault",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          22,
+          21,
+          20,
+          19,
+          18
+        ],
+        "id": "PantheonE",
+        "image": "PantheonE.png",
+        "maxrank": 5,
+        "name": "Aegis Assault",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          180,
+          165,
+          150
+        ],
+        "id": "PantheonR",
+        "image": "PantheonR.png",
+        "maxrank": 3,
+        "name": "Grand Starfall",
+        "slot": "R"
+      }
+    ]
+  },
+  "800": {
+    "id": "Mel",
+    "name": "Mel",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "id": "MelQ",
+        "image": "MelQ.png",
+        "maxrank": 5,
+        "name": "Radiant Barrage",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          30,
+          28.5,
+          27,
+          25.5,
+          24
+        ],
+        "id": "MelW",
+        "image": "MelW.png",
+        "maxrank": 5,
+        "name": "Rebuttal",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          11,
+          10.5,
+          10,
+          9.5,
+          9
+        ],
+        "id": "MelE",
+        "image": "MelE.png",
+        "maxrank": 5,
+        "name": "Solar Snare",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          90,
+          60
+        ],
+        "id": "MelR",
+        "image": "MelR.png",
+        "maxrank": 3,
+        "name": "Golden Eclipse",
+        "slot": "R"
+      }
+    ]
+  },
+  "804": {
+    "id": "Yunara",
+    "name": "Yunara",
+    "spells": [
+      {
+        "cooldown": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "id": "YunaraQ",
+        "image": "YunaraQ.png",
+        "maxrank": 5,
+        "name": "Cultivation of Spirit",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "id": "YunaraW",
+        "image": "YunaraW.png",
+        "maxrank": 5,
+        "name": "Arc of Judgment | Arc of Ruin",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "id": "YunaraE",
+        "image": "YunaraE.png",
+        "maxrank": 5,
+        "name": "Kanmei's Steps | Untouchable Shadow",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          90,
+          80
+        ],
+        "id": "YunaraR",
+        "image": "YunaraR.png",
+        "maxrank": 3,
+        "name": "Transcend One's Self",
+        "slot": "R"
+      }
+    ]
+  },
+  "805": {
+    "id": "Locke",
+    "name": "Locke",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "id": "LockeQ",
+        "image": "LockeQ.png",
+        "maxrank": 5,
+        "name": "Ritual Nails",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          18,
+          17,
+          16,
+          15,
+          14
+        ],
+        "id": "LockeW",
+        "image": "LockeW.png",
+        "maxrank": 5,
+        "name": "Soul Ignition",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "id": "LockeE",
+        "image": "LockeE.png",
+        "maxrank": 5,
+        "name": "Ashen Pursuit",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "LockeR",
+        "image": "LockeR.png",
+        "maxrank": 3,
+        "name": "Purgatory",
+        "slot": "R"
+      }
+    ]
+  },
+  "81": {
+    "id": "Ezreal",
+    "name": "Ezreal",
+    "spells": [
+      {
+        "cooldown": [
+          5.5,
+          5.25,
+          5,
+          4.75,
+          4.5
+        ],
+        "id": "EzrealQ",
+        "image": "EzrealQ.png",
+        "maxrank": 5,
+        "name": "Mystic Shot",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "id": "EzrealW",
+        "image": "EzrealW.png",
+        "maxrank": 5,
+        "name": "Essence Flux",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          26,
+          23,
+          20,
+          17,
+          14
+        ],
+        "id": "EzrealE",
+        "image": "EzrealE.png",
+        "maxrank": 5,
+        "name": "Arcane Shift",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          105,
+          90
+        ],
+        "id": "EzrealR",
+        "image": "EzrealR.png",
+        "maxrank": 3,
+        "name": "Trueshot Barrage",
+        "slot": "R"
+      }
+    ]
+  },
+  "82": {
+    "id": "Mordekaiser",
+    "name": "Mordekaiser",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          7,
+          6,
+          5,
+          4
+        ],
+        "id": "MordekaiserQ",
+        "image": "MordekaiserQ.png",
+        "maxrank": 5,
+        "name": "Obliterate",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          12,
+          11,
+          10,
+          9,
+          8
+        ],
+        "id": "MordekaiserW",
+        "image": "MordekaiserW.png",
+        "maxrank": 5,
+        "name": "Indestructible",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          14,
+          12,
+          10,
+          8
+        ],
+        "id": "MordekaiserE",
+        "image": "MordekaiserE.png",
+        "maxrank": 5,
+        "name": "Death's Grasp",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          110,
+          100
+        ],
+        "id": "MordekaiserR",
+        "image": "MordekaiserR.png",
+        "maxrank": 3,
+        "name": "Realm of Death",
+        "slot": "R"
+      }
+    ]
+  },
+  "83": {
+    "id": "Yorick",
+    "name": "Yorick",
+    "spells": [
+      {
+        "cooldown": [
+          6,
+          5.5,
+          5,
+          4.5,
+          4
+        ],
+        "id": "YorickQ",
+        "image": "YorickQ.png",
+        "maxrank": 5,
+        "name": "Last Rites",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          20,
+          18,
+          16,
+          14,
+          12
+        ],
+        "id": "YorickW",
+        "image": "YorickW.png",
+        "maxrank": 5,
+        "name": "Dark Procession",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          11,
+          10,
+          9,
+          8
+        ],
+        "id": "YorickE",
+        "image": "YorickE.png",
+        "maxrank": 5,
+        "name": "Mourning Mist",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          160,
+          130,
+          100
+        ],
+        "id": "YorickR",
+        "image": "YorickR.png",
+        "maxrank": 3,
+        "name": "Eulogy of the Isles",
+        "slot": "R"
+      }
+    ]
+  },
+  "84": {
+    "id": "Akali",
+    "name": "Akali",
+    "spells": [
+      {
+        "cooldown": [
+          1.5,
+          1.5,
+          1.5,
+          1.5,
+          1.5
+        ],
+        "id": "AkaliQ",
+        "image": "AkaliQ.png",
+        "maxrank": 5,
+        "name": "Five Point Strike",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          20,
+          19,
+          18,
+          17,
+          16
+        ],
+        "id": "AkaliW",
+        "image": "AkaliW.png",
+        "maxrank": 5,
+        "name": "Twilight Shroud",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          14.5,
+          13,
+          11.5,
+          10
+        ],
+        "id": "AkaliE",
+        "image": "AkaliE.png",
+        "maxrank": 5,
+        "name": "Shuriken Flip",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          90,
+          60
+        ],
+        "id": "AkaliR",
+        "image": "AkaliR.png",
+        "maxrank": 3,
+        "name": "Perfect Execution",
+        "slot": "R"
+      }
+    ]
+  },
+  "85": {
+    "id": "Kennen",
+    "name": "Kennen",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          6.25,
+          5.5,
+          4.75,
+          4
+        ],
+        "id": "KennenShurikenHurlMissile1",
+        "image": "KennenShurikenHurlMissile1.png",
+        "maxrank": 5,
+        "name": "Thundering Shuriken",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          13,
+          11.25,
+          9.5,
+          7.75,
+          6
+        ],
+        "id": "KennenBringTheLight",
+        "image": "KennenBringTheLight.png",
+        "maxrank": 5,
+        "name": "Electrical Surge",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "id": "KennenLightningRush",
+        "image": "KennenLightningRush.png",
+        "maxrank": 5,
+        "name": "Lightning Rush",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          120,
+          120
+        ],
+        "id": "KennenShurikenStorm",
+        "image": "KennenShurikenStorm.png",
+        "maxrank": 3,
+        "name": "Slicing Maelstrom",
+        "slot": "R"
+      }
+    ]
+  },
+  "86": {
+    "id": "Garen",
+    "name": "Garen",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "id": "GarenQ",
+        "image": "GarenQ.png",
+        "maxrank": 5,
+        "name": "Decisive Strike",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          22,
+          19.5,
+          17,
+          14.5,
+          12
+        ],
+        "id": "GarenW",
+        "image": "GarenW.png",
+        "maxrank": 5,
+        "name": "Courage",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          9,
+          8.25,
+          7.5,
+          6.75,
+          6
+        ],
+        "id": "GarenE",
+        "image": "GarenE.png",
+        "maxrank": 5,
+        "name": "Judgment",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "GarenR",
+        "image": "GarenR.png",
+        "maxrank": 3,
+        "name": "Demacian Justice",
+        "slot": "R"
+      }
+    ]
+  },
+  "875": {
+    "id": "Sett",
+    "name": "Sett",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          8,
+          7,
+          6,
+          5
+        ],
+        "id": "SettQ",
+        "image": "SettQ.png",
+        "maxrank": 5,
+        "name": "Knuckle Down",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          18,
+          16.5,
+          15,
+          13.5,
+          12
+        ],
+        "id": "SettW",
+        "image": "SettW.png",
+        "maxrank": 5,
+        "name": "Haymaker",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          16,
+          14.5,
+          13,
+          11.5,
+          10
+        ],
+        "id": "SettE",
+        "image": "SettE.png",
+        "maxrank": 5,
+        "name": "Facebreaker",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "SettR",
+        "image": "SettR.png",
+        "maxrank": 3,
+        "name": "The Show Stopper",
+        "slot": "R"
+      }
+    ]
+  },
+  "876": {
+    "id": "Lillia",
+    "name": "Lillia",
+    "spells": [
+      {
+        "cooldown": [
+          6,
+          5.5,
+          5,
+          4.5,
+          4
+        ],
+        "id": "LilliaQ",
+        "image": "LilliaQ.png",
+        "maxrank": 5,
+        "name": "Blooming Blows",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "LilliaW",
+        "image": "LilliaW.png",
+        "maxrank": 5,
+        "name": "Watch Out! Eep!",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "id": "LilliaE",
+        "image": "LilliaE.png",
+        "maxrank": 5,
+        "name": "Swirlseed",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          150,
+          130,
+          110
+        ],
+        "id": "LilliaR",
+        "image": "LilliaR.png",
+        "maxrank": 3,
+        "name": "Lilting Lullaby",
+        "slot": "R"
+      }
+    ]
+  },
+  "887": {
+    "id": "Gwen",
+    "name": "Gwen",
+    "spells": [
+      {
+        "cooldown": [
+          6.5,
+          5.75,
+          5,
+          4.25,
+          3.5
+        ],
+        "id": "GwenQ",
+        "image": "GwenQ.png",
+        "maxrank": 5,
+        "name": "Snip Snip!",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          22,
+          21,
+          20,
+          19,
+          18
+        ],
+        "id": "GwenW",
+        "image": "GwenW.png",
+        "maxrank": 5,
+        "name": "Hallowed Mist",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          13,
+          12.5,
+          12,
+          11.5,
+          11
+        ],
+        "id": "GwenE",
+        "image": "GwenE.png",
+        "maxrank": 5,
+        "name": "Skip 'n Slash",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "GwenR",
+        "image": "GwenR.png",
+        "maxrank": 3,
+        "name": "Needlework",
+        "slot": "R"
+      }
+    ]
+  },
+  "888": {
+    "id": "Renata",
+    "name": "Renata Glasc",
+    "spells": [
+      {
+        "cooldown": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "id": "RenataQ",
+        "image": "RenataQ.png",
+        "maxrank": 5,
+        "name": "Handshake",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          28,
+          27,
+          26,
+          25,
+          24
+        ],
+        "id": "RenataW",
+        "image": "RenataW.png",
+        "maxrank": 5,
+        "name": "Bailout",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "RenataE",
+        "image": "RenataE.png",
+        "maxrank": 5,
+        "name": "Loyalty Program",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          150,
+          130,
+          110
+        ],
+        "id": "RenataR",
+        "image": "RenataR.png",
+        "maxrank": 3,
+        "name": "Hostile Takeover",
+        "slot": "R"
+      }
+    ]
+  },
+  "89": {
+    "id": "Leona",
+    "name": "Leona",
+    "spells": [
+      {
+        "cooldown": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "id": "LeonaShieldOfDaybreak",
+        "image": "LeonaShieldOfDaybreak.png",
+        "maxrank": 5,
+        "name": "Shield of Daybreak",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "LeonaSolarBarrier",
+        "image": "LeonaSolarBarrier.png",
+        "maxrank": 5,
+        "name": "Eclipse",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          10.5,
+          9,
+          7.5,
+          6
+        ],
+        "id": "LeonaZenithBlade",
+        "image": "LeonaZenithBlade.png",
+        "maxrank": 5,
+        "name": "Zenith Blade",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          90,
+          75,
+          60
+        ],
+        "id": "LeonaSolarFlare",
+        "image": "LeonaSolarFlare.png",
+        "maxrank": 3,
+        "name": "Solar Flare",
+        "slot": "R"
+      }
+    ]
+  },
+  "893": {
+    "id": "Aurora",
+    "name": "Aurora",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          8.5,
+          8,
+          7.5,
+          7
+        ],
+        "id": "AuroraQ",
+        "image": "AuroraQ.png",
+        "maxrank": 5,
+        "name": "Twofold Hex",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          22,
+          21,
+          20,
+          19,
+          18
+        ],
+        "id": "AuroraW",
+        "image": "AuroraW.png",
+        "maxrank": 5,
+        "name": "Across the Veil",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          15,
+          14,
+          13,
+          12,
+          11
+        ],
+        "id": "AuroraE",
+        "image": "AuroraE.png",
+        "maxrank": 5,
+        "name": "The Weirding",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          140,
+          120,
+          100
+        ],
+        "id": "AuroraR",
+        "image": "AuroraR.png",
+        "maxrank": 3,
+        "name": "Between Worlds",
+        "slot": "R"
+      }
+    ]
+  },
+  "895": {
+    "id": "Nilah",
+    "name": "Nilah",
+    "spells": [
+      {
+        "cooldown": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "id": "NilahQ",
+        "image": "NilahQ.png",
+        "maxrank": 5,
+        "name": "Formless Blade",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          26,
+          25,
+          24,
+          23,
+          22
+        ],
+        "id": "NilahW",
+        "image": "NilahW.png",
+        "maxrank": 5,
+        "name": "Jubilant Veil",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "id": "NilahE",
+        "image": "NilahE.png",
+        "maxrank": 5,
+        "name": "Slipstream",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          110,
+          95,
+          80
+        ],
+        "id": "NilahR",
+        "image": "NilahR.png",
+        "maxrank": 3,
+        "name": "Apotheosis",
+        "slot": "R"
+      }
+    ]
+  },
+  "897": {
+    "id": "KSante",
+    "name": "K'Sante",
+    "spells": [
+      {
+        "cooldown": [
+          3.5,
+          3.5,
+          3.5,
+          3.5,
+          3.5
+        ],
+        "id": "KSanteQ",
+        "image": "KSanteQ.png",
+        "maxrank": 5,
+        "name": "Ntofo Strikes",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "KSanteW",
+        "image": "KSanteW.png",
+        "maxrank": 5,
+        "name": "Path Maker",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          10,
+          9.5,
+          9,
+          8.5,
+          8
+        ],
+        "id": "KSanteE",
+        "image": "KSanteE.png",
+        "maxrank": 5,
+        "name": "Footwork",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "KSanteR",
+        "image": "KSanteR.png",
+        "maxrank": 3,
+        "name": "All Out",
+        "slot": "R"
+      }
+    ]
+  },
+  "9": {
+    "id": "Fiddlesticks",
+    "name": "Fiddlesticks",
+    "spells": [
+      {
+        "cooldown": [
+          15,
+          14.5,
+          14,
+          13.5,
+          13
+        ],
+        "id": "FiddleSticksQ",
+        "image": "FiddleSticksQ.png",
+        "maxrank": 5,
+        "name": "Terrify",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          10,
+          9.5,
+          9,
+          8.5,
+          8
+        ],
+        "id": "FiddleSticksW",
+        "image": "FiddleSticksW.png",
+        "maxrank": 5,
+        "name": "Bountiful Harvest",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "id": "FiddleSticksE",
+        "image": "FiddleSticksE.png",
+        "maxrank": 5,
+        "name": "Reap",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          140,
+          110,
+          80
+        ],
+        "id": "FiddleSticksR",
+        "image": "FiddleSticksR.png",
+        "maxrank": 3,
+        "name": "Crowstorm",
+        "slot": "R"
+      }
+    ]
+  },
+  "90": {
+    "id": "Malzahar",
+    "name": "Malzahar",
+    "spells": [
+      {
+        "cooldown": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "id": "MalzaharQ",
+        "image": "MalzaharQ.png",
+        "maxrank": 5,
+        "name": "Call of the Void",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "id": "MalzaharW",
+        "image": "MalzaharW.png",
+        "maxrank": 5,
+        "name": "Void Swarm",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          11,
+          10,
+          9,
+          8,
+          7
+        ],
+        "id": "MalzaharE",
+        "image": "MalzaharE.png",
+        "maxrank": 5,
+        "name": "Malefic Visions",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          140,
+          110,
+          80
+        ],
+        "id": "MalzaharR",
+        "image": "MalzaharR.png",
+        "maxrank": 3,
+        "name": "Nether Grasp",
+        "slot": "R"
+      }
+    ]
+  },
+  "901": {
+    "id": "Smolder",
+    "name": "Smolder",
+    "spells": [
+      {
+        "cooldown": [
+          5.5,
+          5,
+          4.5,
+          4,
+          3.5
+        ],
+        "id": "SmolderQ",
+        "image": "SmolderQ.png",
+        "maxrank": 5,
+        "name": "Super Scorcher Breath",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        "id": "SmolderW",
+        "image": "SmolderW.png",
+        "maxrank": 5,
+        "name": "Achooo!",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          24,
+          22,
+          20,
+          18,
+          16
+        ],
+        "id": "SmolderE",
+        "image": "SmolderE.png",
+        "maxrank": 5,
+        "name": "Flap, Flap, Flap",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          110,
+          100
+        ],
+        "id": "SmolderR",
+        "image": "SmolderR.png",
+        "maxrank": 3,
+        "name": "MMOOOMMMM!",
+        "slot": "R"
+      }
+    ]
+  },
+  "902": {
+    "id": "Milio",
+    "name": "Milio",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "id": "MilioQ",
+        "image": "MilioQ.png",
+        "maxrank": 5,
+        "name": "Ultra Mega Fire Kick",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          29,
+          27,
+          25,
+          23,
+          21
+        ],
+        "id": "MilioW",
+        "image": "MilioW.png",
+        "maxrank": 5,
+        "name": "Cozy Campfire",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "id": "MilioE",
+        "image": "MilioE.png",
+        "maxrank": 5,
+        "name": "Warm Hugs",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          160,
+          145,
+          130
+        ],
+        "id": "MilioR",
+        "image": "MilioR.png",
+        "maxrank": 3,
+        "name": "Breath of Life",
+        "slot": "R"
+      }
+    ]
+  },
+  "904": {
+    "id": "Zaahen",
+    "name": "Zaahen",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          7.5,
+          7,
+          6.5,
+          6
+        ],
+        "id": "ZaahenQ",
+        "image": "ZaahenQ.png",
+        "maxrank": 5,
+        "name": "The Darkin Glaive",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          14,
+          13.5,
+          13,
+          12.5,
+          12
+        ],
+        "id": "ZaahenW",
+        "image": "ZaahenW.png",
+        "maxrank": 5,
+        "name": "Dreaded Return",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          10,
+          9.5,
+          9,
+          8.5,
+          8
+        ],
+        "id": "ZaahenE",
+        "image": "ZaahenE.png",
+        "maxrank": 5,
+        "name": "Aureate Rush",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          110,
+          95,
+          80
+        ],
+        "id": "ZaahenR",
+        "image": "ZaahenR.png",
+        "maxrank": 3,
+        "name": "Grim Deliverance",
+        "slot": "R"
+      }
+    ]
+  },
+  "91": {
+    "id": "Talon",
+    "name": "Talon",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          7.5,
+          7,
+          6.5,
+          6
+        ],
+        "id": "TalonQ",
+        "image": "TalonQ.png",
+        "maxrank": 5,
+        "name": "Noxian Diplomacy",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          9,
+          8.5,
+          8,
+          7.5,
+          7
+        ],
+        "id": "TalonW",
+        "image": "TalonW.png",
+        "maxrank": 5,
+        "name": "Rake",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "id": "TalonE",
+        "image": "TalonE.png",
+        "maxrank": 5,
+        "name": "Assassin's Path",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          100,
+          80,
+          60
+        ],
+        "id": "TalonR",
+        "image": "TalonR.png",
+        "maxrank": 3,
+        "name": "Shadow Assault",
+        "slot": "R"
+      }
+    ]
+  },
+  "910": {
+    "id": "Hwei",
+    "name": "Hwei",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "id": "HweiQ",
+        "image": "HweiQ.png",
+        "maxrank": 5,
+        "name": "Subject: Disaster",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          18,
+          17.5,
+          17,
+          16.5,
+          16
+        ],
+        "id": "HweiW",
+        "image": "HweiW.png",
+        "maxrank": 5,
+        "name": "Subject: Serenity",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          11.5,
+          11,
+          10.5,
+          10
+        ],
+        "id": "HweiE",
+        "image": "HweiE.png",
+        "maxrank": 5,
+        "name": "Subject: Torment",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          100,
+          80
+        ],
+        "id": "HweiR",
+        "image": "HweiR.png",
+        "maxrank": 3,
+        "name": "Spiraling Despair",
+        "slot": "R"
+      }
+    ]
+  },
+  "92": {
+    "id": "Riven",
+    "name": "Riven",
+    "spells": [
+      {
+        "cooldown": [
+          13,
+          13,
+          13,
+          13,
+          13
+        ],
+        "id": "RivenTriCleave",
+        "image": "RivenTriCleave.png",
+        "maxrank": 5,
+        "name": "Broken Wings",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          11,
+          10,
+          9,
+          8,
+          7
+        ],
+        "id": "RivenMartyr",
+        "image": "RivenMartyr.png",
+        "maxrank": 5,
+        "name": "Ki Burst",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "id": "RivenFeint",
+        "image": "RivenFeint.png",
+        "maxrank": 5,
+        "name": "Valor",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          120,
+          90,
+          60
+        ],
+        "id": "RivenFengShuiEngine",
+        "image": "RivenFengShuiEngine.png",
+        "maxrank": 3,
+        "name": "Blade of the Exile",
+        "slot": "R"
+      }
+    ]
+  },
+  "950": {
+    "id": "Naafiri",
+    "name": "Naafiri",
+    "spells": [
+      {
+        "cooldown": [
+          9,
+          8.5,
+          8,
+          7.5,
+          7
+        ],
+        "id": "NaafiriQ",
+        "image": "NaafiriQ.png",
+        "maxrank": 5,
+        "name": "Darkin Daggers",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          26,
+          24,
+          22,
+          20,
+          18
+        ],
+        "id": "NaafiriR",
+        "image": "NaafiriR.png",
+        "maxrank": 5,
+        "name": "The Call of the Pack",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          11,
+          10,
+          9,
+          8,
+          7
+        ],
+        "id": "NaafiriE",
+        "image": "NaafiriE.png",
+        "maxrank": 5,
+        "name": "Eviscerate",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          110,
+          95,
+          80
+        ],
+        "id": "NaafiriW",
+        "image": "NaafiriW.png",
+        "maxrank": 3,
+        "name": "Hounds' Pursuit",
+        "slot": "R"
+      }
+    ]
+  },
+  "96": {
+    "id": "KogMaw",
+    "name": "Kog'Maw",
+    "spells": [
+      {
+        "cooldown": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "id": "KogMawQ",
+        "image": "KogMawQ.png",
+        "maxrank": 5,
+        "name": "Caustic Spittle",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          17,
+          17,
+          17,
+          17,
+          17
+        ],
+        "id": "KogMawBioArcaneBarrage",
+        "image": "KogMawBioArcaneBarrage.png",
+        "maxrank": 5,
+        "name": "Bio-Arcane Barrage",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "id": "KogMawVoidOoze",
+        "image": "KogMawVoidOoze.png",
+        "maxrank": 5,
+        "name": "Void Ooze",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          2,
+          1.5,
+          1
+        ],
+        "id": "KogMawLivingArtillery",
+        "image": "KogMawLivingArtillery.png",
+        "maxrank": 3,
+        "name": "Living Artillery",
+        "slot": "R"
+      }
+    ]
+  },
+  "98": {
+    "id": "Shen",
+    "name": "Shen",
+    "spells": [
+      {
+        "cooldown": [
+          8,
+          7.25,
+          6.5,
+          5.75,
+          5
+        ],
+        "id": "ShenQ",
+        "image": "ShenQ.png",
+        "maxrank": 5,
+        "name": "Twilight Assault",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          16,
+          14.5,
+          13,
+          11.5,
+          10
+        ],
+        "id": "ShenW",
+        "image": "ShenW.png",
+        "maxrank": 5,
+        "name": "Spirit's Refuge",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          18,
+          16,
+          14,
+          12,
+          10
+        ],
+        "id": "ShenE",
+        "image": "ShenE.png",
+        "maxrank": 5,
+        "name": "Shadow Dash",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          200,
+          180,
+          160
+        ],
+        "id": "ShenR",
+        "image": "ShenR.png",
+        "maxrank": 3,
+        "name": "Stand United",
+        "slot": "R"
+      }
+    ]
+  },
+  "99": {
+    "id": "Lux",
+    "name": "Lux",
+    "spells": [
+      {
+        "cooldown": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "id": "LuxLightBinding",
+        "image": "LuxLightBinding.png",
+        "maxrank": 5,
+        "name": "Light Binding",
+        "slot": "Q"
+      },
+      {
+        "cooldown": [
+          12,
+          11.5,
+          11,
+          10.5,
+          10
+        ],
+        "id": "LuxPrismaticWave",
+        "image": "LuxPrismaticWave.png",
+        "maxrank": 5,
+        "name": "Prismatic Barrier",
+        "slot": "W"
+      },
+      {
+        "cooldown": [
+          10,
+          9.5,
+          9,
+          8.5,
+          8
+        ],
+        "id": "LuxLightStrikeKugel",
+        "image": "LuxLightStrikeKugel.png",
+        "maxrank": 5,
+        "name": "Lucent Singularity",
+        "slot": "E"
+      },
+      {
+        "cooldown": [
+          60,
+          50,
+          40
+        ],
+        "id": "LuxR",
+        "image": "LuxR.png",
+        "maxrank": 3,
+        "name": "Final Spark",
+        "slot": "R"
+      }
+    ]
+  }
+}

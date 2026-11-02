@@ -14,21 +14,26 @@ import { SearchablePicker, type PickerOption } from "./SearchablePicker";
 
 interface SummonerSpellSlotProps {
   spell: SummonerSpellName;
+  displaySpell?: SummonerSpellName;
   cooldown: ActiveCooldown | null;
   now: number;
-  onSpellChange: (spell: SummonerSpellName) => void;
+  onSpellChange?: (spell: SummonerSpellName) => void;
   onToggleCooldown: () => void;
+  swapDisabled?: boolean;
 }
 
 export function SummonerSpellSlot({
   spell,
+  displaySpell,
   cooldown,
   now,
   onSpellChange,
   onToggleCooldown,
+  swapDisabled = false,
 }: SummonerSpellSlotProps) {
   const [pickerOpen, setPickerOpen] = useState(false);
   const anchorRef = useRef<HTMLDivElement>(null);
+  const shownSpell = displaySpell ?? spell;
 
   const spellOptions: PickerOption[] = useMemo(
     () =>
@@ -60,42 +65,54 @@ export function SummonerSpellSlot({
 
   return (
     <div className="summoner-slot-group">
-    <div className="summoner-slot" ref={anchorRef}>
-      <button
-        type="button"
-        className={`summoner-btn ${showOverlay ? "on-cooldown" : ""}`}
-        onClick={onToggleCooldown}
-        title={showOverlay ? "Click to clear cooldown" : "Click to start cooldown"}
-      >
-        <img src={getSpellIconUrl(spell)} alt={spell} className="summoner-img" />
-        {showOverlay ? (
-          <>
-            <div className="cooldown-dial" style={dialStyle} aria-hidden />
-            <span className="cooldown-timer">{formatCooldown(remaining)}</span>
-          </>
+      <div className="summoner-slot" ref={anchorRef}>
+        <button
+          type="button"
+          className={`summoner-btn ${showOverlay ? "on-cooldown" : ""}`}
+          onClick={onToggleCooldown}
+          title={
+            showOverlay
+              ? "Click to clear cooldown"
+              : `Click to start ${shownSpell} cooldown`
+          }
+        >
+          <img
+            src={getSpellIconUrl(shownSpell)}
+            alt={shownSpell}
+            className="summoner-img"
+          />
+          {showOverlay ? (
+            <>
+              <div className="cooldown-dial" style={dialStyle} aria-hidden />
+              <span className="cooldown-timer">{formatCooldown(remaining)}</span>
+            </>
+          ) : null}
+        </button>
+        {!swapDisabled && onSpellChange ? (
+          <button
+            type="button"
+            className="summoner-swap-btn"
+            onClick={(e) => {
+              e.stopPropagation();
+              setPickerOpen(true);
+            }}
+            title="Change summoner spell"
+            aria-label={`Change ${spell}`}
+          >
+            ↻
+          </button>
         ) : null}
-      </button>
-      <button
-        type="button"
-        className="summoner-swap-btn"
-        onClick={(e) => {
-          e.stopPropagation();
-          setPickerOpen(true);
-        }}
-        title="Change summoner spell"
-        aria-label={`Change ${spell}`}
-      >
-        ↻
-      </button>
-      <SearchablePicker
-        open={pickerOpen}
-        onClose={() => setPickerOpen(false)}
-        options={spellOptions}
-        onSelect={(id) => onSpellChange(id)}
-        title="Summoner spell"
-        anchorRef={anchorRef}
-      />
-    </div>
+        {!swapDisabled && onSpellChange ? (
+          <SearchablePicker
+            open={pickerOpen}
+            onClose={() => setPickerOpen(false)}
+            options={spellOptions}
+            onSelect={(id) => onSpellChange(id)}
+            title="Summoner spell"
+            anchorRef={anchorRef}
+          />
+        ) : null}
+      </div>
       <input
         className="spell-off-time"
         type="text"
@@ -103,7 +120,7 @@ export function SummonerSpellSlot({
         value={offCooldownDisplay}
         placeholder="--:--"
         title="In-game time when spell is back up"
-        aria-label={`${spell} ready at`}
+        aria-label={`${shownSpell} ready at`}
         tabIndex={-1}
       />
     </div>
